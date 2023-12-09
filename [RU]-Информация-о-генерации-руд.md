@@ -1,0 +1,1 @@
+Таблица Excel: [Таблица генерации руд](https://docs.google.com/spreadsheets/d/1P3Baz4y5vgJ3XrCoNs4l3BXGPiFEPlW7i4taPEWpTB4/edit#gid=0)
