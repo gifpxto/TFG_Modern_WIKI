@@ -10,7 +10,7 @@
 
 
 [EN]
-Welcome to the TFG Wiki:1.20.х.
+Welcome to the Wiki TFG:1.20.х.
 
 Here you can find the information you are interested in about some mods in our modpack.
 
