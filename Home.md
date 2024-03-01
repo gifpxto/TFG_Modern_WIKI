@@ -4,7 +4,7 @@
 Здесь вы можете найти интересующую вас информацию о некоторых модах в нашем модпаке.
 
 Категории разделены на русско-язычных и англо-язычных пользователей.
-
+Если вы хотите, чтобы мы добавили еще какую-либо информацию на наш wiki, пишите в наш [Discord](https://discord.gg/y4khKF9zjT)!
 
 ***
 
@@ -15,3 +15,4 @@ Welcome to the Wiki TFG:1.20.х.
 Here you can find the information you are interested in about some mods in our modpack.
 
 The categories are divided into Russian-speaking and English-speaking users.
+If you want us to add any more information to our wiki, write to our [Discord](https://discord.gg/y4khKF9zjT)!
