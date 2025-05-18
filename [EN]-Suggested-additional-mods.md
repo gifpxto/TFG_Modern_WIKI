@@ -1,4 +1,4 @@
-Here's some more mods that are compatible with TFG but aren't included by default for various reasons (usually performance related). Feel free to add them to your own instance of the modpack!
+Here's some more mods that are compatible with TFG but aren't included by default. Feel free to add them to your own instance of the modpack!
 
 * TFC Caelum ([CF](https://www.curseforge.com/minecraft/mc-mods/tfc-caelum), [MR](https://modrinth.com/mod/tfc-caelum)) - a realistic sky mod that shows planets, accurate constellations, moon phases, and so on. Not included by default because it crashes MacOS clients.
 * All-In-One, Macaw's Mods for TFC ([CF](https://www.curseforge.com/minecraft/mc-mods/macaws-for-terrafirmacraft)) - Adds a bunch of furniture! Some users were reporting performance issues with this, while others had no problems.
