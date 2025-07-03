@@ -23,10 +23,8 @@ There are two methods available for creating particle emitting blocks; `tfg:part
 		.particleForced(true)
 
 ```
-The above example will make a decoration block that spawns green `minecraft:dust` particles above the block.
-
+The above example will make a decoration block that spawns green `minecraft:dust` particles above the block. v
 ![particle_emitter_decoration_example](https://github.com/user-attachments/assets/82e6671e-acc6-4373-abfd-e4a4a03e1bc2)
-
 Notes: 
 * Other kubejs binders still work with this e.g. `.tagBlock()`
 * Forcing particles will enable them to appear at far distances, but they will not generate if the player is not within range.
