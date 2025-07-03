@@ -39,11 +39,10 @@ Notes:
 ## Decorative Plant Blocks
 There are two methods available for decorative plant blocks `tfg:decorative_plant` and `tfg:double_decorative_plant`. Decorative_plant will create a block with typical plant block attributes like random offset, instant break, non place able on unsupported faces, and smaller box size. While the double_decorative block does the same thing but as a two-block tall plant. By default the builder will automatically make loot tables for harvesting the plant with knives, hoes, and scythes.
 
-### Method
+### Methods
 ```js
 event.create(string name, 'tfg:decorative_plant')                    // Default box size (3, 0, 3, 13, 7, 13)
 ```
-And
 ```js
 event.create(string name, 'tfg:double_decorative_plant')             // Default box size (2, 0, 2, 14, 16, 14)
 ```
@@ -55,7 +54,6 @@ event.create(string name, 'tfg:double_decorative_plant')             // Default 
 		.tagItem('tfg:venus_plants')
 		.box(3, 0, 3, 13, 14, 13)
 ```
-And
 ```js
 	event.create('tfg:test', 'tfg:double_decorative_plant')
 		.soundType('nether_wart')
