@@ -64,7 +64,7 @@ And
 		.renderType('translucent')
 ```
 
-You will also need to proved a blockstate file for the two block plants, like this:
+You will also need to proved a blockstate file for the double_decorative_plant, like this:
 ```json
 {
   "variants": {
