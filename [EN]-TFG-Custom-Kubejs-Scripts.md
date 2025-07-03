@@ -1,11 +1,42 @@
 # Startup Scripts
+## General Info
+* Other kubejs binders still work with any of these methods e.g. `.tagBlock()`
+* Unless otherwise stated--All new methods can accept cardinal based block state jsons to allow them to rotate around the y-axis. Example below.
+
+Example of a cardinal block state json. v
+```json
+{
+  "variants": {
+    "facing=east": {
+      "model": "tfg:block/test",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "tfg:block/test",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "tfg:block/test"
+    },
+    "facing=west": {
+      "model": "tfg:block/test",
+      "y": 90
+    }
+  }
+}
+```
+
+***
+***
+***
+
 ## Particle Emitter Blocks
 There are two methods available for creating particle emitting blocks; `tfg:particle_emitter_decoration` and `tfg:particle_emitter`. Creating a particle_emitter_decoration with make a block with properties similar to a grass block--With random offset, smaller box size, canSurvive conditions, etc. Creating a particle_emitter will create a normal minecraft block.
 
 ### Method
 ```js
 	event.create(string name, 'tfg:particle_emitter_decoration') // or 'tfg:particle_emitter'
-		.particleOffset(double x, double y, double z)        // Determines the offset from the block that the particles spawn at. (default: 0.25, 1.0, 0.25)
+		.particleOffset(double x, double y, double z)        // Determines the offset range that the particles spawn at. (default: 0.25, 1.0, 0.25)
 		.particleVelocity(double x, double y, double z)      // Determines the velocity of the particles. (default: 0.0, 0.07, 0.0)
 		.particle(string simpleParticleType)                 // Determines the type of particle
 		.dustColor(float r, float g, float b, float scale)   // Optional. If particle type is 'minecraft:dust', assigns color and scale. (float from 0.0 to 1.0)
@@ -28,7 +59,6 @@ StartupEvents.registry('block', event => {
 The above example will make a decoration block that spawns green `minecraft:dust` particles above the block. v
 ![particle_emitter_decoration_example](https://github.com/user-attachments/assets/82e6671e-acc6-4373-abfd-e4a4a03e1bc2)
 Notes: 
-* Other kubejs binders still work with this e.g. `.tagBlock()`
 * Forcing particles will enable them to appear at far distances, but they will not generate if the player is not within range.
 * All binders are optional, the builder method has pre set defaults.
 * Particles in Minecraft behave with their own custom hard-coded physics on a per-particle basis. A particle may not generate as you might expect.
@@ -85,8 +115,9 @@ An example of `tfg:decorative_plant`. v
 ![decorative_plant_example](https://github.com/user-attachments/assets/dea8d5e2-e1f0-4c85-8600-17d6528b655d)
 An example of `tfg:double_decorative_plant`. v
 ![double_decorative_plant_example](https://github.com/user-attachments/assets/56c6b828-e726-43c8-86eb-600af1830e22)
+Notes:
+* Double decorative blocks do not currently support cardinal block states.
 
 ***
 ***
 ***
-
