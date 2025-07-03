@@ -25,10 +25,66 @@ There are two methods available for creating particle emitting blocks; `tfg:part
 ```
 The above example will make a decoration block that spawns green `minecraft:dust` particles above the block.
 
-![particle_emitter_example](https://github.com/user-attachments/assets/787b85eb-a5e5-4167-a13c-ca502ce64831)
+![particle_emitter_decoration_example](https://github.com/user-attachments/assets/82e6671e-acc6-4373-abfd-e4a4a03e1bc2)
 
 Notes: 
 * Other kubejs binders still work with this e.g. `.tagBlock()`
 * Forcing particles will enable them to appear at far distances, but they will not generate if the player is not within range.
 * All binders are optional, the builder method has pre set defaults.
 * Particles in Minecraft behave with their own custom hard-coded physics on a per-particle basis. A particle may not generate as you might expect.
+
+***
+***
+***
+
+
+## Decorative Plant Blocks
+There are two methods available for decorative plant blocks `tfg:decorative_plant` and `tfg:double_decorative_plant`. Decorative_plant will create a block with typical plant block attributes like random offset, instant break, non place able on unsupported faces, and smaller box size. While the double_decorative block does the same thing but as a two-block tall plant. By default the builder will automatically make loot tables for harvesting the plant with knives, hoes, and scythes.
+
+### Method
+```js
+event.create(string name, 'tfg:decorative_plant')                    // Default box size (3, 0, 3, 13, 7, 13)
+```
+And
+```js
+event.create(string name, 'tfg:double_decorative_plant')             // Default box size (2, 0, 2, 14, 16, 14)
+```
+
+### Examples
+```js
+	event.create('tfg:test', 'tfg:decorative_plant')
+		.soundType('nether_wart')        
+		.tagItem('tfg:venus_plants')
+		.box(3, 0, 3, 13, 14, 13)
+```
+And
+```js
+	event.create('tfg:test', 'tfg:double_decorative_plant')
+		.soundType('nether_wart')
+		.tagItem('tfg:venus_plants')
+		.lightLevel(0.4)
+		.renderType('translucent')
+```
+
+You will also need to proved a blockstate file for the two block plants, like this:
+```json
+{
+  "variants": {
+    "half=lower": {
+      "model": "tfg:block/test_bottom"
+    },
+    "half=upper": {
+      "model": "tfg:block/test_top"
+    }
+  }
+}
+```
+An example of `tfg:decorative_plant`. v
+![decorative_plant_example](https://github.com/user-attachments/assets/dea8d5e2-e1f0-4c85-8600-17d6528b655d)
+An example of `tfg:double_decorative_plant`. v
+![double_decorative_plant_example](https://github.com/user-attachments/assets/56c6b828-e726-43c8-86eb-600af1830e22)
+
+***
+***
+***
+
