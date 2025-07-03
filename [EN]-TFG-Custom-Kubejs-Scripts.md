@@ -14,6 +14,7 @@ There are two methods available for creating particle emitting blocks; `tfg:part
 ```
 ### Example
 ```js
+StartupEvents.registry('block', event => {
 	event.create('tfg:test', 'tfg:particle_emitter_decoration')		
                 .particleOffset(0.3, 2, 0.3)                        //x, y, z
 		.particleVelocity(0, 0.1, 0)                        //x, y, z
@@ -21,6 +22,7 @@ There are two methods available for creating particle emitting blocks; `tfg:part
 		.dustColor(0.0, 1.0, 0.2, 1.5)                      //r, g, b, scale
 		.particleCount(6)
 		.particleForced(true)
+})
 
 ```
 The above example will make a decoration block that spawns green `minecraft:dust` particles above the block. v
@@ -49,17 +51,21 @@ event.create(string name, 'tfg:double_decorative_plant')             // Default 
 
 ### Examples
 ```js
+StartupEvents.registry('block', event => {
 	event.create('tfg:test', 'tfg:decorative_plant')
 		.soundType('nether_wart')        
 		.tagItem('tfg:venus_plants')
 		.box(3, 0, 3, 13, 14, 13)
+})
 ```
 ```js
+StartupEvents.registry('block', event => {
 	event.create('tfg:test', 'tfg:double_decorative_plant')
 		.soundType('nether_wart')
 		.tagItem('tfg:venus_plants')
 		.lightLevel(0.4)
 		.renderType('translucent')
+})
 ```
 
 You will also need to proved a blockstate file for the double_decorative_plant, like this:
