@@ -12,11 +12,6 @@ There are two methods available for creating particle emitting blocks; `tfg:part
 		.particleCount(int)                                  // Determines the number of particles spawning per tick. (Default: 1)
 		.particleForced(boolean)                             // Determines if the particles will be visible from a far distance. (Default: false)
 ```
-Note: 
-* Other kubejs binders still work with this e.g. `.tagBlock()`
-* Forcing particles will enable them to appear at far distances, but they will not generate if the player is not within range.
-* All binders are optional, the builder method has pre set defaults.
-
 ### Example
 ```js
 	event.create('tfg:test', 'tfg:particle_emitter_decoration')		
@@ -31,3 +26,9 @@ Note:
 The above example will make a decoration block that spawns green `minecraft:dust` particles above the block.
 
 ![particle_emitter_example](https://github.com/user-attachments/assets/787b85eb-a5e5-4167-a13c-ca502ce64831)
+
+Notes: 
+* Other kubejs binders still work with this e.g. `.tagBlock()`
+* Forcing particles will enable them to appear at far distances, but they will not generate if the player is not within range.
+* All binders are optional, the builder method has pre set defaults.
+* Particles in Minecraft behave with their own custom hard-coded physics on a per-particle basis. A particle may not generate as you might expect.
