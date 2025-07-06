@@ -76,5 +76,6 @@ If you want to use a fluid tag; use the example below. Instead of `Fluid.of()`
 
 # Greate:
 [Documentation](https://github.com/GreateBeyondTheHorizon/Greate/wiki)
+
 If you want to generate a recipe for a gregtech machine _without_ greate generating a recipe (for example, a bender recipe that you don't want in the mech press), put `_electric_only` or `_manual_only` on the end of the recipe ID.
 (`_manual_only` is inspired by base create, where this suffix stops create from generating a bulk blasting recipe from a smelting recipe, etc)
