@@ -67,6 +67,11 @@ If you want to use a fluid tag; use the example below. Instead of `Fluid.of()`
 ***
 # Java:
 
+[Extra Mixins](https://github.com/LlamaLad7/MixinExtras/wiki)
+
+If your mixin overrides anything in minecraft or injects into a method that was inherited from something in minecraft, your mixin needs `remap = true`. Everything else should use `remap = false`.
+
+To get a mixin's remap path, right-click the method in intellij and hit Copy Special > Mixin Target Reference
 
 ***
 
