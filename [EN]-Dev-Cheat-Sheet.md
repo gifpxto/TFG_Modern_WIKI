@@ -69,3 +69,7 @@ If you want to use a fluid tag; use the example below. Instead of `Fluid.of()`
 
 
 ***
+
+# JSON:
+
+***
