@@ -68,7 +68,7 @@ If you want to use a fluid tag; use the example below. Instead of `Fluid.of()`
 
 ***
 # Java:
-
+## Extra Mixins
 [Extra Mixins](https://github.com/LlamaLad7/MixinExtras/wiki)
 
 If your mixin overrides anything in minecraft or injects into a method that was inherited from something in minecraft, your mixin needs `remap = true`. Everything else should use `remap = false`.
@@ -82,6 +82,7 @@ To get a mixin's remap path, right-click the method in intellij and hit Copy Spe
 ***
 
 # Greate:
+## Prevent Auto Generation
 [Documentation](https://github.com/GreateBeyondTheHorizon/Greate/wiki)
 
 If you want to generate a recipe for a gregtech machine _without_ greate generating a recipe (for example, a bender recipe that you don't want in the mech press), put `_electric_only` or `_manual_only` on the end of the recipe ID.
