@@ -64,6 +64,8 @@ If you want to use a fluid tag; use the example below. Instead of `Fluid.of()`
 ```js
     JsonIO.of({ amount: int, value: { tag: "forge:fluid_tag" }})
 ```
+(this is fixed in GT 7!)
+
 ***
 # Java:
 
