@@ -87,3 +87,6 @@ To get a mixin's remap path, right-click the method in intellij and hit Copy Spe
 
 If you want to generate a recipe for a gregtech machine _without_ greate generating a recipe (for example, a bender recipe that you don't want in the mech press), put `_electric_only` or `_manual_only` on the end of the recipe ID.
 (`_manual_only` is inspired by base create, where this suffix stops create from generating a bulk blasting recipe from a smelting recipe, etc)
+
+# Firmalife
+You can grow planters instantly by right-clicking them with a block of bedrock.
