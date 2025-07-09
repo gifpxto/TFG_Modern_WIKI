@@ -67,7 +67,11 @@ If you want to use a fluid tag; use the example below. Instead of `Fluid.of()`
 (this is fixed in GT 7!)
 
 ## Custom Chemical Formulas
-If you've got a custom material with a more complex chemical formula, but you need to tell gregtech "it's composed of X oxygen, Y hydrogen, Z whatever" for it to generate decomp recipes, you can use `material.setFormula("Al2Si2O5(OH)4", true)` to change the chemical formula tooltip to whatever you'd like! I think the `true` turns the numbers into subscripts.
+If you've got a custom material with a more complex chemical formula, but you need to tell gregtech "it's composed of X oxygen, Y hydrogen, Z whatever" for it to generate decomp recipes, you can use:
+```js
+    material.setFormula("Al2Si2O5(OH)4", true)
+```
+to change the chemical formula tooltip to whatever you'd like! I think the `true` turns the numbers into subscripts.
 
 ***
 # Java:
