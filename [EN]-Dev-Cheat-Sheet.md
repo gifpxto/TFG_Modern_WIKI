@@ -60,18 +60,11 @@ materials.forEach(material => {
 3. For each file path, read its contents, and write new data if missing. (example above: existingData)
 
 ## Using Fluid Tags
-If you want to use a fluid tag; use the example below. Instead of `Fluid.of()`
+If you want to use a fluid tag in a gregtech recipe; use the example below. Instead of `Fluid.of()`
 ```js
     JsonIO.of({ amount: int, value: { tag: "forge:fluid_tag" }})
 ```
 (this is fixed in GT 7!)
-
-## Custom Chemical Formulas
-If you've got a custom material with a more complex chemical formula, but you need to tell gregtech "it's composed of X oxygen, Y hydrogen, Z whatever" for it to generate decomp recipes, you can use:
-```js
-    material.setFormula("Al2Si2O5(OH)4", true)
-```
-to change the chemical formula tooltip to whatever you'd like! I think the `true` turns the numbers into subscripts.
 
 ***
 # Java:
@@ -97,3 +90,18 @@ If you want to generate a recipe for a gregtech machine _without_ greate generat
 
 # Firmalife
 You can grow planters instantly by right-clicking them with a block of bedrock.
+
+# GregTech
+## Custom Chemical Formulas
+If you've got a custom material with a more complex chemical formula, but you need to tell gregtech "it's composed of X oxygen, Y hydrogen, Z whatever" for it to generate decomp recipes, you can use:
+```js
+    material.setFormula("Al2Si2O5(OH)4", true)
+```
+to change the chemical formula tooltip to whatever you'd like! I think the `true` turns the numbers into subscripts.
+
+## Balancing Chemical Formulas
+The gregtech discord has a bot for checking your chemical formulas are balanced. [Here's](https://discord.com/channels/701354865217110096/1186025944222269580/1392395245248974900) an example.
+
+For solid items, 1 mol = however many atoms are in that molecule of that item, so 1 mol of Al2O3 is 5 sapphire dust.
+
+For liquid items it's the opposite, where 1 mol = 1 bucket. So 1 mol of H2O is one bucket.
