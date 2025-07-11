@@ -29,35 +29,94 @@ Here is an example of using an array in a recipe to produce the same array, exce
 ## JavaScript to JSON
 The example below is used in the armor trim builder.
 ```js
-materials.forEach(material => {
-    const trimfilepaths = [
-      `kubejs/data/minecraft/trim_material/${material.materialName}.json`,
-      `kubejs/data/tfc/trim_material/${material.materialName}.json`
-    ];
+     materials.forEach(material => {
+         const trimfilepaths = [
+           `kubejs/data/minecraft/trim_material/${material.materialName}.json`,
+           `kubejs/data/tfc/trim_material/${material.materialName}.json`
+         ];
   
-    const newtrimdata = {
-      asset_name: material.materialName,
-      description: {
-        color: material.nameColor,
-        translate: `trim_material.tfc.${material.materialName}`
-      },
-      ingredient: material.itemName,
-      item_model_index: material.indexNumber
-    };
+         const newtrimdata = {
+           asset_name: material.materialName,
+           description: {
+             color: material.nameColor,
+             translate: `trim_material.tfc.${material.materialName}`
+           },
+           ingredient: material.itemName,
+           item_model_index: material.indexNumber
+         };
   
-    trimfilepaths.forEach(trimfilepaths => {
-      const existingData = JsonIO.read(trimfilepaths);
+         trimfilepaths.forEach(trimfilepaths => {
+           const existingData = JsonIO.read(trimfilepaths);
   
-      // Only write if the file is missing or contents are different
-      if (JSON.stringify(existingData) !== JSON.stringify(newtrimdata)) {
-        JsonIO.write(trimfilepaths, newtrimdata);
-      }
-    });
-  });
+           // Only write if the file is missing or contents are different
+           if (JSON.stringify(existingData) !== JSON.stringify(newtrimdata)) {
+             JsonIO.write(trimfilepaths, newtrimdata);
+           }
+         });
+       });
 ```
 1. Declare the file paths. (example above: `trimfilepaths`)
 2. Create a const version of the json information. (example above: `newtrimdata`)
 3. For each file path, read its contents, and write new data if missing. (example above: existingData)
+
+## Printing Recipe JSONs to Log
+Useful for seeing how recipe Jsons are currently written so that you can edit them.
+```js
+	event.forEachRecipe({ id: string }, (recipe) => {
+		console.log(recipe.json.toString());
+	});
+```
+* You can replace `{id: string}` with any kubejs recipe method; like `{type: string}` or `{mod: string}` for example.
+
+## Adding Circuits to Pre-Existing Recipes
+You can add circuit numbers to gtceu by overwritting its json like so:
+```js
+	event.findRecipes({ id: string }).forEach(recipe => {
+		// Get the existing "inputs" JsonObject
+		const inputs = recipe.json.get("inputs");
+
+		// Get the current item array or create a new one
+		const itemArray = inputs.has("item") ? Java.from(inputs.get("item")) : [];
+
+		// Push the circuit input Json
+		itemArray.push({
+			content: {
+				type: "gtceu:circuit",
+				configuration: 1
+			},
+			chance: 0,
+			maxChance: 10000,
+			tierChanceBoost: 0
+		});
+
+		// Set the updated item array back into the inputs
+		inputs.add("item", itemArray);
+
+		// Re-apply modified inputs into recipe JSON
+		recipe.json.add("inputs", inputs);
+	});
+```
+You can also directly overwrite the inputs as well, this will remove any other pre-existing inputs:
+```js
+	event.findRecipes({ id: string }).forEach(recipe => {
+			recipe.json.add("inputs", 
+				{
+					item: [
+						{
+							content: {
+							type: "gtceu:circuit",
+							configuration: 1
+							},
+							chance: 0,
+							maxChance: 10000,
+							tierChanceBoost: 0
+						}
+					]
+				}
+			)
+		})
+```
+* You can replace `{id: string}` with any kubejs recipe method; like `{type: string}` or `{mod: string}` for example.
 
 ## Using Fluid Tags
 If you want to use a fluid tag in a gregtech recipe; use the example below. Instead of `Fluid.of()`
@@ -65,6 +124,18 @@ If you want to use a fluid tag in a gregtech recipe; use the example below. Inst
     JsonIO.of({ amount: int, value: { tag: "forge:fluid_tag" }})
 ```
 (this is fixed in GT 7!)
+
+## Chanced Input/Output
+How to write chanced input/output ingredients for gtceu recipes.
+```js
+     .chancedOutput('minecraft:dirt', 100, 0)
+     .chancedInput('minecraft:dirt', 100, 0)
+
+     .chancedFluidInput(Fluid.of('minecraft:water', 100), 1000, 0)
+     .chancedFluidOutput('minecraft:water 1000', 100, 0)
+```
+1. First number is the chance with 1 being 0.01% and 10000 being 100%
+2. Second number is the increase with each energy tier (this feature is scrapped for GTm 7.0)
 
 ***
 # Java:
