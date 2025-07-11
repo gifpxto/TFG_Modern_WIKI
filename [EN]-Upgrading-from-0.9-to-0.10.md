@@ -9,5 +9,6 @@ Worlds from 0.9 are safe to update to 0.10, but there are a few minor breaking c
 3. Several ores have been moved around, most notably certus quartz and the aluminium/bauxite/ilmenite vein are now only on the moon. Check your field guide for more information.
 4. Centrifuging quartz sand now gives nether quartz instead of certus quartz. If you want infinite certus quartz, check out the moon.
 5. Chorus fruit can now only be grown on the moon in an electric greenhouse instead of irradiating regular fruit.
+6. Lava from a hose pulley is no longer infinite. You can still use it as a fuel, but there's several other early game options to try out as well: creosote (from wood or coal), oilsands, or seed oil (and bio diesel) from new Sunflower and Rapeseed plants!
 
 Check out the 0.10 changelog for a full list of all the other changes.
