@@ -11,5 +11,6 @@ Worlds from 0.9 are safe to update to 0.10, but there are a few minor breaking c
 5. Chorus fruit can now only be grown on the moon in an electric greenhouse instead of irradiating regular fruit.
 6. Lava from a hose pulley is no longer infinite. You can still use it as a fuel, but there's several other early game options to try out as well: creosote (from wood or coal), oilsands, or seed oil (and bio diesel) from new Sunflower and Rapeseed plants!
 7. Almost every AE2-related recipe has been changed, so you will need to update all of your patterns.
+8. Steam 'n' Rails is currently on an alpha version for Create 6 support, so some of your trains/bogeys may be invisible or glitchy.
 
 Check out the 0.10 changelog for a full list of all the other changes.
