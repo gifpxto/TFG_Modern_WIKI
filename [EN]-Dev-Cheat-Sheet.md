@@ -69,6 +69,10 @@ Useful for seeing how recipe Jsons are currently written so that you can edit th
 * You can replace `{id: string}` with any kubejs recipe method; like `{type: string}` or `{mod: string}` for example.
 
 ## Adding Circuits to Pre-Existing Recipes
+Pre-made utility script can be found at: [gtceu/utility.js](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/blob/dev/kubejs/server_scripts/gregtech/utility.js)
+
+And the global array at: [gtceu/constants.js](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/blob/dev/kubejs/startup_scripts/gtceu/constants.js)
+
 You can add circuit numbers to gtceu by overwritting its json like so:
 ```js
 	event.findRecipes({ id: string }).forEach(recipe => {
