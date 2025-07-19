@@ -16,7 +16,7 @@
 
 **Lava** set it to `0` if you don't want lava at the bottom of your dimension.
 
-##= Density Functions
+## Density Functions
 These all affect the initial generation of the dimension, for what's solid and what's air.
 
 Here's what all the vanilla ones do:
