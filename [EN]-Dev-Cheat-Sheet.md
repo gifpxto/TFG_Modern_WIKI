@@ -26,6 +26,10 @@ Here is an example of using an array in a recipe to produce the same array, exce
 		).id(`tfg:stonecutter/${item.replace(/:/g, "/")}`)
 	})
 ```
+Note: If you are using multiple inputs or multiple subtractions to will have to format it like this example:
+```js
+	let example = Ingredient.of('#forge:tag').subtract('item:1').subtract('item:2').withCount(8)
+```
 ## JavaScript to JSON
 The example below is used in the armor trim builder.
 ```js
