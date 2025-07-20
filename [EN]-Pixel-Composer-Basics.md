@@ -77,3 +77,5 @@ The timeline controls your animation with the use of key-frames. You can play th
 
 **1\) Settings**
 > Something important to know is that you will control the timeline length and frame rate in the settings menu in the bottom right. Note that the framerate wont be applied to your export, just the preview. You control the framerate of the export in the export node panel.
+
+> TODO: Replace image files with links.
