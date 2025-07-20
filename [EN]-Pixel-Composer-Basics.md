@@ -3,7 +3,7 @@
 <h1 align="center">  Basics </h1>
 <p align="center"> Lets break down the elements. </p>
 <p align="center">
-  <img width="1440" height="760" alt="full" src="https://github.com/user-attachments/assets/14cbcb75-e44b-4e5b-80ef-9c8ee8ed6472" />
+  <img width="1440" height="720" alt="full" src="https://github.com/user-attachments/assets/14cbcb75-e44b-4e5b-80ef-9c8ee8ed6472" />
 </p>
 
 <h2 align="center"> A) Preview Window </h2>
