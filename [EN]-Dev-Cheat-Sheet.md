@@ -147,6 +147,32 @@ How to write chanced input/output ingredients for gtceu recipes.
 
 ***
 # Java:
+## Forge Registries get particle type
+In order to use particle types from other mods without making them dependencies you can use ` ForgeRegistries.PARTICLE_TYPES.getValue()`. Here is an example using `ae2:lightning_fx`. If the mod isnt present it will fallback to `minecraft:end_rod`.
+```java
+@Override
+		public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random) {
+			for (int i = 0; i < 4; i++) {
+				if (level.isClientSide) {
+					ParticleType<?> pt = ForgeRegistries.PARTICLE_TYPES.getValue(new ResourceLocation("ae2", "lightning_fx"));
+					if (pt instanceof SimpleParticleType) {
+						level.addAlwaysVisibleParticle((SimpleParticleType) pt, true,
+								pos.getX() + 0.5 + (random.nextFloat() - 0.5) * 0.5,
+								pos.getY() + random.nextDouble(),
+								pos.getZ() + 0.5 + (random.nextFloat() - 0.5) * 0.5,
+								0.1, 0.1, 0.1);
+					} else {
+						// Fallback with vanilla particle
+						level.addAlwaysVisibleParticle(ParticleTypes.END_ROD, true,
+								pos.getX() + 0.5,
+								pos.getY() + 0.5,
+								pos.getZ() + 0.5,
+								0.1, 0.1, 0.1);
+					}
+				}
+			}
+		}
+```
 ## Extra Mixins
 [Extra Mixins](https://github.com/LlamaLad7/MixinExtras/wiki)
 
