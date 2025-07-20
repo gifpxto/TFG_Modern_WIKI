@@ -147,7 +147,8 @@ How to write chanced input/output ingredients for gtceu recipes.
 
 ***
 # Java:
-## Forge Registries get particle type
+
+## Forge Registries Get Particle Type
 In order to use particle types from other mods without making them dependencies you can use ` ForgeRegistries.PARTICLE_TYPES.getValue()`. Here is an example using `ae2:lightning_fx`. If the mod isnt present it will fallback to `minecraft:end_rod`.
 ```java
 @Override
