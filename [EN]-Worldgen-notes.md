@@ -7,6 +7,8 @@
 
 **Noise**: `min_y` is the bottom of the dimension, but doesn't place bedrock by itself. `height` is the total height counting up from min_y (so its value does not = the build limit). `size_horizontal`/`size_vertical` affects performance of noise. Bigger numbers are more performant but make the noise look like jpg artifacts.
 
+**Spawn Target**: This specifies "good conditions" for a new player to spawn in a brand new world, so they aren't put in the middle of the ocean (usually). We aren't using this, since ad astra keeps your X/Z coordinates when traveling between dims.
+
 ### Noise Router
 **Aquifers**: These stop the entire underground from being flooded by the default fluid. [Here](https://gist.github.com/jacobsjo/0ce1f9d02e5c3e490e228ac5ad810482)'s a guide on how to use them.
 
