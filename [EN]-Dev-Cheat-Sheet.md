@@ -126,13 +126,6 @@ You can also directly overwrite the inputs as well, this will remove any other p
 ```
 * You can replace `{id: string}` with any kubejs recipe method; like `{type: string}` or `{mod: string}` for example.
 
-## Using Fluid Tags
-If you want to use a fluid tag in a gregtech recipe; use the example below. Instead of `Fluid.of()`
-```js
-    JsonIO.of({ amount: int, value: { tag: "forge:fluid_tag" }})
-```
-(this is fixed in GT 7!)
-
 ## Chanced Input/Output
 How to write chanced input/output ingredients for gtceu recipes.
 ```js
