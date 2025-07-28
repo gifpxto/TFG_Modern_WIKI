@@ -28,7 +28,7 @@ Here's what all the vanilla ones do:
 * **Caves/Pillars**: Affects the sort of "lumpiness" you see on slopes.
 
 ### Surface Rule
-The density functions build up what is solid and what is air, while the surface rule decides what block to place in all of the solid area. It "executes" from top to bottom, and once something sets a block, nothing else here can affect it.
+The density functions build up what is solid and what is air, while the surface rule decides what block to place in all of the solid area. It "executes" from top to bottom (in the file, not in the world), and once something sets a block, nothing else here can affect it.
 
 ## Carvers
 These run _after_ the noise settings. They're responsible for the randomly placed canyons and thin tunnels. They also have their own settings for filling them with lava at a certain Y level, if that's something you want to control.
