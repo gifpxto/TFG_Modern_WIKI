@@ -121,3 +121,16 @@ You will likely have to reformat the output a bit. Here is the example above cle
 				.build()
 			)
 ```
+
+# Optional
+Currently the script accepts a json string inside the command line but that doesn't work if the json string is longer than the text limit. So I have a modified python script to read from a json file instead.
+> Replace this section of 'multis.py':
+```py
+input_json = json_input("Enter the input json: ")
+```
+> With this:
+```py
+with open("input.json", "r", encoding="utf-8") as f:
+    input_json = json.load(f)
+```
+Now instead of asking for an input json string it will read a file in the folder called 'input.json' which is where you will place your code.
