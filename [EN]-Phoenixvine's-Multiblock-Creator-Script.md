@@ -170,13 +170,13 @@ def transform_json(input_data):
             "Liczba elementów w statelist nie zgadza się z wymiarami struktury."
         )
 
-    block_to_letter = {"minecraft:air": "A"}
-    next_letter_ord = ord("B")
+    block_to_letter = {"minecraft:air": " "}
+    next_letter_ord = ord("A")
 
     def assign_letter(block_type):
         nonlocal next_letter_ord
         if block_type == "minecraft:air":
-            return "A"
+            return " "
         if block_type not in block_to_letter:
             block_to_letter[block_type] = chr(next_letter_ord)
             next_letter_ord += 1
@@ -230,4 +230,4 @@ def main():
 if __name__ == "__main__":
     main()
 ```
-Now instead of asking for an input json string it will read a file in the folder called "input.json" which is where you will place your code. And write to a file inside the folder called "output.js".
+Now instead of asking for an input json string it will read a file in the folder called "input.json" which is where you will place your code. And write to a file inside the folder called "output.js". Also this will set air as " " instead of "A" for better readability.
