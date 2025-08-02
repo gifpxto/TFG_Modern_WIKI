@@ -123,14 +123,111 @@ You will likely have to reformat the output a bit. Here is the example above cle
 ```
 
 # Optional
-Currently the script accepts a json string inside the command line but that doesn't work if the json string is longer than the text limit. So I have a modified python script to read from a json file instead.
-> Replace this section of 'multis.py':
+Currently the script accepts a json string inside the command line but that doesn't work if the json string is longer than the text limit. So I have a modified python script to read from a json file instead and output to a JS file.
+> Replace the code in 'multis.py' with this:
 ```py
-input_json = json_input("Enter the input json: ")
+import re
+import json
+
+
+def transform_json(input_data):
+    statePos_str = input_data.get("statePosArrayList", "")
+
+    m_blocks = re.search(r"blockstatemap:\[(.*?)\](?:,|})", statePos_str)
+    if not m_blocks:
+        raise ValueError("Nie znaleziono blockstatemap w statePosArrayList.")
+    blockstatemap_str = m_blocks.group(1)
+    block_names = re.findall(r'Name:"(.*?)"', blockstatemap_str)
+
+    # Wyciągamy startpos i endpos
+    m_start = re.search(r"startpos:\{(.*?)\}", statePos_str)
+    m_end = re.search(r"endpos:\{(.*?)\}", statePos_str)
+    if not m_start or not m_end:
+        raise ValueError("Nie znaleziono startpos lub endpos w statePosArrayList.")
+
+    def parse_pos(pos_str):
+        pos = {}
+        for part in pos_str.split(","):
+            key, value = part.split(":")
+            pos[key.strip()] = int(value.strip())
+        return pos
+
+    startpos = parse_pos(m_start.group(1))
+    endpos = parse_pos(m_end.group(1))
+
+    x_dim = endpos["X"] - startpos["X"] + 1
+    y_dim = endpos["Y"] - startpos["Y"] + 1
+    z_dim = endpos["Z"] - startpos["Z"] + 1
+    total_blocks = x_dim * y_dim * z_dim
+
+    m_list = re.search(r"statelist:\[I;(.*?)\]", statePos_str)
+    if not m_list:
+        raise ValueError("Nie znaleziono statelist w statePosArrayList.")
+    statelist_str = m_list.group(1)
+    statelist_nums = [int(x) for x in statelist_str.split(",") if x.strip() != ""]
+    if len(statelist_nums) != total_blocks:
+        raise ValueError(
+            "Liczba elementów w statelist nie zgadza się z wymiarami struktury."
+        )
+
+    block_to_letter = {"minecraft:air": "A"}
+    next_letter_ord = ord("B")
+
+    def assign_letter(block_type):
+        nonlocal next_letter_ord
+        if block_type == "minecraft:air":
+            return "A"
+        if block_type not in block_to_letter:
+            block_to_letter[block_type] = chr(next_letter_ord)
+            next_letter_ord += 1
+        return block_to_letter[block_type]
+
+    structure = []
+    index = 0
+    for _ in range(z_dim):
+        layer = []
+        for _ in range(y_dim):
+            row = []
+            for _ in range(x_dim):
+                block_index = statelist_nums[index]
+                index += 1
+                block_type = block_names[block_index]
+                letter = assign_letter(block_type)
+                row.append(letter)
+            layer.append(row)
+        structure.append(layer)
+
+    keys = {v: k for k, v in block_to_letter.items()}
+
+    return {"structure": structure, "keys": keys}
+
+
+def gen_output(data):
+    output_lines = []
+
+    for aisle in data["structure"]:
+        rows_str = ["".join(row) for row in aisle]
+        tmp = ", ".join(f'"{row}"' for row in rows_str)
+        line = f".aisle({tmp})"
+        output_lines.append(line)
+
+    for key, block in data["keys"].items():
+        output_lines.append(f'   .where("{key}", Predicates.blocks("{block}"))')
+
+    return output_lines
+
+
+def main():
+    with open("input.json", "r", encoding="utf-8") as f:
+        input_json = json.load(f)
+    data = transform_json(input_json)
+    lines = gen_output(data)
+
+    with open("output.js", "w", encoding="utf-8") as out_file:
+        out_file.write("\n".join(lines))
+
+
+if __name__ == "__main__":
+    main()
 ```
-> With this:
-```py
-with open("input.json", "r", encoding="utf-8") as f:
-    input_json = json.load(f)
-```
-Now instead of asking for an input json string it will read a file in the folder called 'input.json' which is where you will place your code.
+Now instead of asking for an input json string it will read a file in the folder called "input.json" which is where you will place your code. And write to a file inside the folder called "output.js".
