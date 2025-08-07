@@ -14,4 +14,4 @@ Worlds from 0.9 are safe to update to 0.10, but there are a few minor breaking c
 8. Steam 'n' Rails is currently on an alpha version for Create 6 support, so some of your trains/bogeys may be invisible or glitchy.
 9. GregTech has had a major version release with several breaking changes, so check out its [changelog](<https://github.com/GregTechCEu/GregTech-Modern/releases>) as well.
 
-Check out the 0.10 changelog for a full list of all the other changes.
+Check out the [TFG changelog](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/releases) for a full list of all the other changes.
