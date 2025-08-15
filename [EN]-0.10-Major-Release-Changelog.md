@@ -19,6 +19,7 @@
 * Significant ore changes: certus quartz, raw aluminium, ilmenite, and some other mid-lategame materials have been moved from the overworld to the moon. Check your field guide for more information. @TomPlop
 * A new system for interstellar item transport, made just for TerraFirmaGreg - new logistical problems to solve and automate. @gustovafing
 * New machines to properly automate food, along with proper compatibility between machines and TFC's food system, so you can't turn rotten grains into fresh bread any more. The electric greenhouse now also always outputs fresh food. @gustovafing & @Redeix
+* The millstone can't mill flour any more for the above reason. There's now a crafting table mortar and pestle recipe instead.
 * New electric refrigerator with different tiers. You can craft the old one into this new one, but please take your food out of it before upgrading otherwise it will be lost! @gustovafing
 * Added many new advanced food items including freeze-dried fruit, calorie paste, and meal bags. @Redeix
 * Main UI overhaul and curseforge branding updated. @Redeix
