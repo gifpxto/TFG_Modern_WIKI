@@ -138,6 +138,28 @@ How to write chanced input/output ingredients for gtceu recipes.
 1. First number is the chance with 1 being 0.01% and 10000 being 100%
 2. Second number is the increase with each energy tier (this feature is scrapped for GTm 7.0)
 
+And if you want a different chance logic, such as XOR:
+
+```js
+const $ChanceLogic = Java.loadClass('com.gregtechceu.gtceu.api.recipe.chance.logic.ChanceLogic')
+
+event.recipes.gtceu.chemical_reactor("test_and")
+	.itemInputs('1x minecraft:stone')
+	.chancedItemOutputLogic($ChanceLogic.XOR)
+	.chancedOutput('2x minecraft:dirt', 5000, 100)
+	.chancedOutput('4x minecraft:dirt', 2500, 600)
+	.duration(400)
+	.EUt(25)
+
+event.recipes.gtceu.chemical_reactor("test_xor")
+	.itemInputs('1x minecraft:stone')
+	.chancedFluidOutputLogic($ChanceLogic.XOR)
+	.chancedFluidOutput('gtceu:oxygen 500', 5000, 0)
+	.chancedFluidOutput('gtceu:fluorine 500', 2500, 0)
+	.duration(400)
+	.EUt(25) 
+```
+
 ***
 # Java:
 
