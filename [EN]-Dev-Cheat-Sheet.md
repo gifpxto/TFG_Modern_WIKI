@@ -199,6 +199,9 @@ If your mixin overrides anything in minecraft or injects into a method that was 
 
 To get a mixin's remap path, right-click the method in intellij and hit Copy Special > Mixin Target Reference
 
+## Debugging
+You can dump an entire object to a string with `ReflectionStringBuilder.toString()`.
+
 ***
 
 # JSON:
