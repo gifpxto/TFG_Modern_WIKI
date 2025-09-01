@@ -3,7 +3,7 @@
 * Other kubejs binders still work with any of these methods e.g. `.tagBlock()`
 * Unless otherwise stated--All new methods can accept cardinal based block state jsons to allow them to rotate around the y-axis. Example below.
 
-Example of a cardinal block state json. v
+Example of a cardinal block state json. 
 ```json
 {
   "variants": {
@@ -123,12 +123,13 @@ You will need to provide states for ALL of the possible heights from 0 to 4, eve
   }
 }
 ```
-An example of `tfg:decorative_plant`. v
+An example of `tfg:decorative_plant`. 
 ![decorative_plant_example](https://github.com/user-attachments/assets/dea8d5e2-e1f0-4c85-8600-17d6528b655d)
-An example of `tfg:tall_decorative_plant`. v
+An example of `tfg:tall_decorative_plant`. 
 ![double_decorative_plant_example](https://github.com/user-attachments/assets/56c6b828-e726-43c8-86eb-600af1830e22)
 Notes:
 * Tall decorative blocks do not currently support cardinal block states.
+* Use the `tfc:if_then` configured feature type to place the tall decorative plants correctly.
 
 ***
 ***
