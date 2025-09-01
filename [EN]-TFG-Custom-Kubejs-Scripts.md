@@ -47,7 +47,7 @@ There are two methods available for creating particle emitting blocks; `tfg:part
 ```js
 StartupEvents.registry('block', event => {
 	event.create('tfg:test', 'tfg:particle_emitter_decoration')		
-                .particleOffset(0.3, 2, 0.3)                        //x, y, z
+		.particleOffset(0.3, 2, 0.3)                        //x, y, z
 		.particleVelocity(0, 0.1, 0)                        //x, y, z
 		.particle('minecraft:dust')
 		.dustColor(0.0, 1.0, 0.2, 1.5)                      //r, g, b, scale
@@ -96,7 +96,7 @@ StartupEvents.registry('block', event => {
 		.tagItem('tfg:venus_plants')
 		.lightLevel(0.4)
 		.renderType('translucent')
-                .height(3) // 2 by default
+		.height(3) // 2 by default
 })
 ```
 
