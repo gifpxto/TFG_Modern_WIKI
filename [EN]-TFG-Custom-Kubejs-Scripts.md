@@ -69,14 +69,15 @@ Notes:
 
 
 ## Decorative Plant Blocks
-There are two methods available for decorative plant blocks `tfg:decorative_plant` and `tfg:double_decorative_plant`. Decorative_plant will create a block with typical plant block attributes like random offset, instant break, non place able on unsupported faces, and smaller box size. While the double_decorative block does the same thing but as a two-block tall plant. By default the builder will automatically make loot tables for harvesting the plant with knives, hoes, and scythes.
+There are two methods available for decorative plant blocks `tfg:decorative_plant` and `tfg:tall_decorative_plant`. Decorative_plant will create a block with typical plant block attributes like random offset, instant break, non place able on unsupported faces, and smaller box size. While the tall_decorative block does the same thing but as an n-block tall plant. Use the `height()` method to set the maximum height of the tall block, up to a maximum of 5. By default the builder will automatically make loot tables for harvesting the plant with knives, hoes, and scythes.
+Both of these also support waterlogging with water, sea water, spring water, and mars water. (More fluids can be added via Core)
 
 ### Methods
 ```js
-event.create(string name, 'tfg:decorative_plant')                    // Default box size (3, 0, 3, 13, 7, 13)
+event.create(string name, 'tfg:decorative_plant')      // Default box size (3, 0, 3, 13, 7, 13)
 ```
 ```js
-event.create(string name, 'tfg:double_decorative_plant')             // Default box size (2, 0, 2, 14, 16, 14)
+event.create(string name, 'tfg:tall_decorative_plant') // Default box size (2, 0, 2, 14, 16, 14)
 ```
 
 ### Examples
@@ -90,33 +91,44 @@ StartupEvents.registry('block', event => {
 ```
 ```js
 StartupEvents.registry('block', event => {
-	event.create('tfg:test', 'tfg:double_decorative_plant')
+	event.create('tfg:test', 'tfg:tall_decorative_plant')
 		.soundType('nether_wart')
 		.tagItem('tfg:venus_plants')
 		.lightLevel(0.4)
 		.renderType('translucent')
+                .height(3) // 2 by default
 })
 ```
 
-You will also need to proved a blockstate file for the double_decorative_plant, like this:
+You will also need to provide a blockstate file for the tall_decorative_plant, like this:
+You will need to provide states for ALL of the possible heights from 0 to 4, even if some are unused! Otherwise you get log spam.
 ```json
 {
   "variants": {
-    "half=lower": {
+    "height=0": {
       "model": "tfg:block/test_bottom"
     },
-    "half=upper": {
+    "height=1": {
       "model": "tfg:block/test_top"
+    },
+    "height=2": {
+      "model": ""
+    },
+    "height=3": {
+      "model": ""
+    },
+    "height=4": {
+      "model": ""
     }
   }
 }
 ```
 An example of `tfg:decorative_plant`. v
 ![decorative_plant_example](https://github.com/user-attachments/assets/dea8d5e2-e1f0-4c85-8600-17d6528b655d)
-An example of `tfg:double_decorative_plant`. v
+An example of `tfg:tall_decorative_plant`. v
 ![double_decorative_plant_example](https://github.com/user-attachments/assets/56c6b828-e726-43c8-86eb-600af1830e22)
 Notes:
-* Double decorative blocks do not currently support cardinal block states.
+* Tall decorative blocks do not currently support cardinal block states.
 
 ***
 ***
