@@ -70,6 +70,7 @@ Notes:
 
 ## Decorative Plant Blocks
 There are two methods available for decorative plant blocks `tfg:decorative_plant` and `tfg:tall_decorative_plant`. Decorative_plant will create a block with typical plant block attributes like random offset, instant break, non place able on unsupported faces, and smaller box size. While the tall_decorative block does the same thing but as an n-block tall plant. Use the `height()` method to set the maximum height of the tall block, up to a maximum of 5. By default the builder will automatically make loot tables for harvesting the plant with knives, hoes, and scythes.
+
 Both of these also support waterlogging with water, sea water, spring water, and mars water. (More fluids can be added via Core)
 
 ### Methods
@@ -101,7 +102,8 @@ StartupEvents.registry('block', event => {
 ```
 
 You will also need to provide a blockstate file for the tall_decorative_plant, like this:
-You will need to provide states for ALL of the possible heights from 0 to 4, even if some are unused! Otherwise you get log spam.
+
+It needs states for ALL of the possible heights from 0 to 4, even if some are unused! Otherwise you get log spam.
 ```json
 {
   "variants": {
