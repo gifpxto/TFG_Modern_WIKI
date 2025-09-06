@@ -69,9 +69,15 @@ Notes:
 
 
 ## Decorative Plant Blocks
-There are two methods available for decorative plant blocks `tfg:decorative_plant` and `tfg:tall_decorative_plant`. Decorative_plant will create a block with typical plant block attributes like random offset, instant break, non place able on unsupported faces, and smaller box size. While the tall_decorative block does the same thing but as an n-block tall plant. Use the `height()` method to set the maximum height of the tall block, up to a maximum of 5. By default the builder will automatically make loot tables for harvesting the plant with knives, hoes, and scythes.
+We have several types of decorative plants.
 
-Both of these also support waterlogging with water, sea water, spring water, and mars water. (More fluids can be added via Core)
+The basic `tfg:decorative_plant` will create a block with typical plant block attributes like random offset, instant break, non placeable on unsupported faces, and smaller box size. By default the builder will automatically make loot tables for harvesting the plant with knives, hoes, and scythes. If you want to replace this item with something else, use the `lootItem()` method, which will mean you can only use shears to pick up the 'original' block. It also supports waterlogging with water, sea water, spring water, and mars water. (More fluids can be added via Core)
+
+The `tfg:tall_decorative_plant` does the same thing but as an n-block tall plant. Use the `height()` method to set the maximum height of the tall block, up to a maximum of 5. 
+
+`tfg:floating_decorative_plant` inherits from the basic one and is made for plants that float on water, like lily pads. It has a boolean `xz_offset()` method (`true` by default) that controls whether or not this block should have a random XZ offset, for things like algae.
+
+`tfg:attached_decorative_plant` inherits from the basic one and is used for plants that are attached to other blocks, like tfc's artists conk. It will only attach to blocks that have the `tfg:decorative_plant_attachable` tag. It also has a `allowVertical()` boolean method (`false` by default) to allow placements on the top and bottom sides of blocks.
 
 ### Methods
 ```js
