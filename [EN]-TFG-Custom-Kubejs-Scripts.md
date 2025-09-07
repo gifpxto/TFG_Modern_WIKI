@@ -137,7 +137,30 @@ An example of `tfg:tall_decorative_plant`.
 ![double_decorative_plant_example](https://github.com/user-attachments/assets/56c6b828-e726-43c8-86eb-600af1830e22)
 Notes:
 * Tall decorative blocks do not currently support cardinal block states.
-* Use the `tfc:if_then` configured feature type to place the tall decorative plants correctly.
+
+## Tall Decorative Plant Configured Features
+To help with placing the tall decorative plants, there's a `tfg:tall_decorative_plant` configured feature. You can use it like this:
+```java
+	"type": "tfg:tall_decorative_plant",
+	"config": {
+		"block": "betterend:lanceleaf",
+		"plantHeight": 5,
+		"minHeight": 4,
+		"maxHeight": 7,
+		"middle": 2
+	}
+```
+* `block` specifies the block ID to use. This must be a `tfg:tall_decorative_plant` block.
+* `plantHeight` is the "normal" height of the plant to use and should be the same as the `height()` method in the block builder.
+* `minHeight` is the minimum height of the plant that you want to be placed. The smallest this can be is `plantHeight - 1`.
+* `maxHeight` is the maximum height of the plant that can be placed. The placer will randomly pick a number between these two for the height of the plant, inclusive.
+* `middle` is the block state ID to either repeat (for taller plants) or omit (for shorter plants)
+
+For example, with the above configuration, you'll get plants like [0, 1, 3, 4] or [0, 1, 2, 2, 2, 3, 4].
+
+The placer also handles waterlogging for you.
+
+<img width="1920" height="1017" alt="2025-09-07_18 47 32" src="https://github.com/user-attachments/assets/52882c45-d2de-4061-b60b-187905fddeea" />
 
 ***
 ***
