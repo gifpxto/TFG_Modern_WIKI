@@ -160,7 +160,7 @@ For example, with the above configuration, you'll get plants like [0, 1, 3, 4] o
 
 The placer also handles waterlogging for you.
 
-<img width="1920" height="1017" alt="2025-09-07_18 47 32" src="https://github.com/user-attachments/assets/52882c45-d2de-4061-b60b-187905fddeea" />
+![Tall plant feature](https://github.com/user-attachments/assets/52882c45-d2de-4061-b60b-187905fddeea)
 
 ***
 ***
