@@ -199,6 +199,12 @@ If your mixin overrides anything in minecraft or injects into a method that was 
 
 To get a mixin's remap path, right-click the method in intellij and hit Copy Special > Mixin Target Reference
 
+## Fancy Mixin Tools
+
+"Annotating the Mixin class with @Pseudo which allows us to target classes which might not be present at compile time, but are at runtime, for this we use the fully qualified class name to target said class." -Kolja
+
+A good example of this is in the Wormsignhandlermixin. This tool should only be used if necessary due to mods/maven being weird.
+
 ## Debugging
 You can dump an entire object to a string with `ReflectionStringBuilder.toString()`.
 
