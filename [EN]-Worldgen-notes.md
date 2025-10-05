@@ -23,7 +23,7 @@ These all affect the initial generation of the dimension, for what's solid and w
 
 Here's what all the vanilla ones do:
 * **Offset**: Mostly controls Y level.
-* **Factor**: Adds the really tall pillars you see in windswept biomes or badlands.
+* **Factor**: Controls how much the underlying 3D noise affects the terrain. Low numbers get you the really tall pillars you see in windswept biomes or badlands.
 * **Jaggedness**: Don't know, but it's zero in oceans?
 * **Caves/Pillars**: Affects the sort of "lumpiness" you see on slopes.
 
