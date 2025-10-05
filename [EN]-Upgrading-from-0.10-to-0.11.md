@@ -7,6 +7,7 @@ Worlds from 0.10 are safe to update to 0.11, but there are a few minor breaking 
 1. A significant amount of EV progression has been reworked:
   - Almost every recipe related to uranium/plutonium/radon has been changed, and now requires Fission on Mars.
   - Nano CPU Wafers now require a product at the end of the Fission progression.
+  - Tungsten now has a new (and more complicated) refinement process.
 2. Windmills and Water wheels are now Greate tiered, and water wheels now require a river to work at their full effectiveness. If you were using them "properly", as in, in a river for your steam age progression, you should be mostly unaffected by this change. If you were spamming tons of them off of placed water sources in your basement, move to a different power source! To help balance this, windmill sails are now even cheaper, and blaze burners are available in the steel age.
 3. The Programmed Circuit Card mod has been removed. This will affect any AE2 setups you have using it, and instead you should use different machines for each circuit (or upgrade to the IV multiblock). We do want to minimize the pain with this though, so if you need a whole assembler for one obscure circuit number for one recipe, please send us a [bug report](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/issues) and we'll switch the numbers around.
 4. The Netherarium and Enderarium have been removed. You will be able to get all their important outputs from Mars. If you have any nether/ender air stored, distill it because those recipes will be going away soon too.
