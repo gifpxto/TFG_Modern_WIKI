@@ -7,20 +7,15 @@
 
 <h2 align="center">Major Changes</h2>
 
-> For minor changes and bug fixes, check out the [changelogs](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/blob/dev/CHANGELOG.md).
+<div align="center">
+  <blockquote>
+     For minor changes and bug fixes, check out the <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/blob/dev/CHANGELOG.md">changelogs</a>.
+  </blockquote>
+</div>
 
-- Build an upgraded rocket and set off to Mars, a long-awaited new dimension! You can get started in EV.
-- Significantly increased durability of hiking boots, and now red steel ones have even more durability while blue steel ones increase your speed a little more.
-- Added recipes for making liquid concrete (for supports) with barrels and mixing bowl.
-- Added a mixer recipe for bio diesel to get started.
-- Added more stone supports, aqueducts, and many other stone type fixes.
-- Added ULV super tanks and super drums, and a 4A HV Dynamo Hatch.
-- Removed raw rubber ingots because they kept confusing people.
-- Fixed mechanical pumps grabbing `tfc:river_water` and not water, boilers rejoice!
-- Refrigerators now have a toggle for forcing food stacking, as a workaround for the food oven's output. It will stack partial stacks down to the oldest expiring item, so be careful when using this!
-- Refrigerators can now also be connected to AE2 and Create Logistics, so you can pull out your food remotely. AE2 doesn't understand the food traits, however, so all your food will visually show as it does in EMI.
-- Refrigerators now have more inventory space per tier.
-- Added some more food options!
+<p align="center">
+<b>Build an upgraded rocket and set off to Mars, a long-awaited new dimension! You can get started in EV.</b>
+</p>
 
 ### Mars
 - Mars is a new planet reachable in early EV.
@@ -52,6 +47,19 @@
 - This is because we've moved to a new AE2 fork which comes with a lot of new features! Shoutouts to [Cosmic Frontiers](https://www.curseforge.com/minecraft/modpacks/cosmic-frontiers) for their work on this.
 - Added the Interplanetary Wireless Card, an infinite-range, cross-dimension upgrade for your wireless terminal but costs a lot of power to transfer items. Great for if you forgot something at home, but not useful for mass logistics.
 - Universal Wireless Terminal is now obtainable at EV instead of IV
+
+### General Changes
+- Significantly increased durability of hiking boots, and now red steel ones have even more durability while blue steel ones increase your speed a little more.
+- Added recipes for making liquid concrete (for supports) with barrels and mixing bowl.
+- Added a mixer recipe for bio diesel to get started.
+- Added more stone supports, aqueducts, and many other stone type fixes.
+- Added ULV super tanks and super drums, and a 4A HV Dynamo Hatch.
+- Removed raw rubber ingots because they kept confusing people.
+- Fixed mechanical pumps grabbing `tfc:river_water` and not water, boilers rejoice!
+- Refrigerators now have a toggle for forcing food stacking, as a workaround for the food oven's output. It will stack partial stacks down to the oldest expiring item, so be careful when using this!
+- Refrigerators can now also be connected to AE2 and Create Logistics, so you can pull out your food remotely. AE2 doesn't understand the food traits, however, so all your food will visually show as it does in EMI.
+- Refrigerators now have more inventory space per tier.
+- Added some more food options!
 
 ### Translation updates
 - Chinese (simplified) @jmecn
