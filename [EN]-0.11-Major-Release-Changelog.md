@@ -2,11 +2,36 @@
 
 <h3 align="center">Warnings & known Issues</h3>
 
-*
+- WARNING! If you're upgrading your world from 0.10 to 0.11, please read the upgrade guide [here](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Upgrading-from-0.10-to-0.11).
 
 <h2 align="center">Major Changes</h2>
 
 > For minor changes and bug fixes, check out the [changelogs](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/blob/dev/CHANGELOG.md).
 
-* Build an upgraded rocket and blast off to Mars--A new dimension which encompasses the EV tier!
-* 
+- Build an upgraded rocket and set off to Mars, a long-awaited new dimension! You can get started in EV.
+- Significantly increased durability of hiking boots, and now red steel ones have even more durability while blue steel ones increase your speed a little more.
+- Added recipes for making liquid concrete (for supports) with barrels and mixing bowl.
+- Added a mixer recipe for bio diesel to get started.
+- Added more stone supports, aqueducts, and many other stone type fixes.
+
+### EV changes
+- Radon, Plutonium, the Microprocessor Mainframe and Nano Circuits are now locked behind Fission tech. You shouldn't need IV-tier circuits for anything before then, please let us know if we've missed something.
+- Plutonium ore has been removed from the Beneath.
+- Tungsten now has a more complicated refinement process! It's pretty straightforward if you just need a little of it, but it has a fully loopable recipe chain too!
+- The Netherarium and Enderarium have been removed. You will be able to get all their important outputs from Mars. If you have any nether/ender air stored, distill it because those recipes will be going away soon too.
+### Create changes
+- Water wheels and windmills are now Greate tiered! Small water wheels are ULS (32 SU max), large water wheels and windmills are LS (128 SU max).
+- Large water wheels are now more expensive to craft (and now need steel), but also generate 128 SU by themselves, so you don't need to double them up any more. All water wheels now require actual rivers to rotate at their full effectiveness. You can still use them in elsewhere at partial efficiency.
+- Windmill Sail Frames no longer generate SU, but are cheaper to craft, only needing a single wrought iron rod per 8 frames. Windmills now also require large open spaces to work at full strength.
+- Water wheels and windmills no longer work in orbit or on the moon, and water wheels no longer work in the Beneath.
+- Blaze burners now only need regular steel to craft, so they are the best option if you want on-demand power generation anywhere you want.
+- Removed all passive sources of steam engine heating.
+- Create Packagers/Jar Packagers are now significantly cheaper to craft.
+### AE2 changes
+- Programmed Circuit Card has been removed because it was incompatible with the above additions. Making several machines for different circuits is intended, however if you need to do something like make a whole assembler for a single unique recipe, let us know and we can move the circuit numbers around.
+- This is because we've moved to a new AE2 fork which comes with a lot of new features! Shoutouts to [Cosmic Frontiers](https://www.curseforge.com/minecraft/modpacks/cosmic-frontiers) for their work on this.
+- Added the Interplanetary Wireless Card, an infinite-range, cross-dimension upgrade for your wireless terminal but costs a lot of power to transfer items. Great for if you forgot something at home, but not useful for mass logistics.
+- Universal Wireless Terminal is now obtainable at EV instead of IV
+### Translation updates
+- Chinese (simplified) @jmecn
+- Ukranian @MetEnBouldry
