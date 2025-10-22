@@ -29,7 +29,7 @@
 
 ### Create changes
 - Water wheels and windmills are now Greate tiered! Small water wheels are ULS (32 SU max), large water wheels and windmills are LS (128 SU max).
-- Large water wheels are now more expensive to craft (and now need steel), but also generate 128 SU by themselves, so you don't need to double them up any more. All water wheels now require actual rivers to rotate at their full effectiveness. You can still use them in elsewhere (Earth + Beneath) at partial efficiency.
+- Large water wheels are now more expensive to craft (and now need steel), but also generate 128 SU by themselves, so you don't need to double them up any more. All water wheels now require actual rivers to rotate at their full effectiveness. You can still use them elsewhere (Earth + Beneath) at partial efficiency.
 - Windmill Sail Frames no longer generate SU, but are cheaper to craft, only needing a single wrought iron rod per 8 frames. Windmills now also require large open spaces to work at full strength.
 - Water wheels and windmills no longer work in orbit or on the moon, and water wheels no longer work in the Beneath.
 - Blaze burners now only need regular steel to craft, so they are the best option if you want on-demand power generation anywhere you want.
