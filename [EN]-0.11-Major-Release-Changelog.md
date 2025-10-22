@@ -23,15 +23,15 @@
 - Added some more food options!
 
 ### Mars
-- Mars is a new planet reachable after progressing through HV.
-- Mars terrain has been developed by scratch using TFC world-gen features.
-- Encounter a variety of new flora and fauna, some of which is tamable and can be used to produce more husbandry products.
-- Harsh weather awaits--With heavy sandstorms that coat the lands in layers of dust.
+- Mars is a new planet reachable in early EV.
+- Mars terrain has been developed by scratch using a mix of TFC and vanilla world-gen systems.
+- Encounter a variety of new flora and fauna, some of which is tamable and farmable, and can be used to produce more husbandry products. Perfect for a break from your factory!
+- Harsh weather awaits--With heavy sandstorms that coat the lands in layers of sand.
 - Something lurks in the deserts; it would be wise to watch your movement.
 
 ### Nuclear Fission
 - A new nuclear fission line has been developed for TFG and available through [Dea's Fission Mod](https://www.curseforge.com/minecraft/mc-mods/deafission).
-- Fission involves a complex heat management puzzle, use different tiers of fuel in combination with cooling solutions to create as much power output as you can! Or... just do something simple. Up to you! Don't worry, our reactors are designed with safety in mind and will simply shutdown if overheating.
+- Fission involves a complex heat management puzzle, using different tiers of fuel in combination with cooling solutions to create as much power output as you can! Or... just do something simple. Up to you! Don't worry, our reactors are designed with safety in mind and will simply shutdown if they overheat.
 
 ### EV changes
 - Radon, Plutonium, the Microprocessor Mainframe and Nano Circuits are now locked behind Fission tech. You shouldn't need IV-tier circuits for anything before then, please let us know if we've missed something.
