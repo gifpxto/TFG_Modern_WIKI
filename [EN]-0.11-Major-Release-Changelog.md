@@ -2,7 +2,7 @@
 
 <h3 align="center">Warnings & known Issues</h3>
 
-- As always--We recommend you download a new instance of TFG and copy your save files across (along with your waypoints, configs, etc.) instead of updating directly in place. Also, make backups often!
+- As always--We recommend you download a new instance of TFG and copy your save files across (along with your xaeros folder, options.txt, etc) instead of updating directly in place. Also, make backups often!
 - WARNING! If you're upgrading your world from 0.10 to 0.11, please read the upgrade guide [here](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Upgrading-from-0.10-to-0.11).
 
 <h2 align="center">Major Changes</h2>
