@@ -2,6 +2,7 @@
 
 <h3 align="center">Warnings & known Issues</h3>
 
+- As always--We recommend you download a new instance of TFG and copy your save files across (along with your waypoints, configs, etc.) instead of updating directly in place. Also, make backups often!
 - WARNING! If you're upgrading your world from 0.10 to 0.11, please read the upgrade guide [here](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Upgrading-from-0.10-to-0.11).
 
 <h2 align="center">Major Changes</h2>
@@ -20,6 +21,17 @@
 - Refrigerators can now also be connected to AE2 and Create Logistics, so you can pull out your food remotely. AE2 doesn't understand the food traits, however, so all your food will visually show as it does in EMI.
 - Refrigerators now have more inventory space per tier.
 - Added some more food options!
+
+### Mars
+- Mars is a new planet reachable after progressing through HV.
+- Mars terrain has been developed by scratch using TFC world-gen features.
+- Encounter a variety of new flora and fauna, some of which is tamable and can be used to produce more husbandry products.
+- Harsh weather awaits--With heavy sandstorms that coat the lands in layers of dust.
+- Something lurks in the deserts; it would be wise to watch your movement.
+
+### Nuclear Fission
+- A new nuclear fission line has been developed for TFG and available through [Dea's Fission Mod](https://www.curseforge.com/minecraft/mc-mods/deafission).
+- Fission involves a complex heat management puzzle, use different tiers of fuel in combination with cooling solutions to create as much power output as you can! Or... just do something simple. Up to you! Don't worry, our reactors are designed with safety in mind and will simply shutdown if overheating.
 
 ### EV changes
 - Radon, Plutonium, the Microprocessor Mainframe and Nano Circuits are now locked behind Fission tech. You shouldn't need IV-tier circuits for anything before then, please let us know if we've missed something.
