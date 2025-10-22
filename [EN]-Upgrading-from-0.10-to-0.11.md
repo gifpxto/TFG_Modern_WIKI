@@ -14,4 +14,4 @@ Worlds from 0.10 are safe to update to 0.11, but there are a few minor breaking 
 4. The Netherarium and Enderarium have been removed. You will be able to get all their important outputs from Mars. If you have any nether/ender air stored, distill it because those recipes will be going away soon too.
 5. Processed thorium items like ingots, rods, etc have been removed. Macerate them all into dust first!
 6. If you still have any old "replace me" items from your 0.7 to 0.9 upgrade, they will be deleted, so be sure to convert them all!
-7. Rubber ingots have been removed.
+7. Raw rubber ingots have been removed.
