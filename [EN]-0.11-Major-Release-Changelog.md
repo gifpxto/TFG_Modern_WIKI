@@ -36,7 +36,7 @@
 - Create Packagers/Jar Packagers are now significantly cheaper to craft.
 
 ### AE2 changes
-- Programmed Circuit Card has been removed because it was incompatible with the above additions. Making several machines for different circuits is intended, however if you need to do something like make a whole assembler for a single unique recipe, let us know and we can move the circuit numbers around.
+- Programmed Circuit Card has been removed because it was incompatible with the new AE2 fork. Making several machines for different circuits is intended, however if you need to do something like make a whole assembler for a single unique recipe, let us know and we can move the circuit numbers around.
 - This is because we've moved to a new AE2 fork which comes with a lot of new features! Shoutouts to [Cosmic Frontiers](https://www.curseforge.com/minecraft/modpacks/cosmic-frontiers) for their work on this.
 - Added the Interplanetary Wireless Card, an infinite-range, cross-dimension upgrade for your wireless terminal but costs a lot of power to transfer items. Great for if you forgot something at home, but not useful for mass logistics.
 - Universal Wireless Terminal is now obtainable at EV instead of IV
