@@ -2,7 +2,7 @@
 
 <h3 align="center">警告与已知问题</h3>
 
-* 如果您正将存档从 0.9 升级至 0.10，请阅读 [此处](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-Upgrading-from-0.9-to-0.10) 的升级指南。
+* 如果您正将存档从 0.9 升级至 0.10，请阅读 [此处](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-从-0.9-升级到-0.10) 的升级指南。
 * 部分物品存在多个不正确的回收配方。
 * 格雷科技的范围化工具在破坏方块时显示图形或播放音效不正确，但其功能正常。
 
