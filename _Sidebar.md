@@ -1,8 +1,14 @@
 [Home](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki)
-<p> 
-&nbsp;├─ Upgrade Guides<br> 
-&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ 0.7 to 0.9<br> 
-&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ 0.9 to 0.10<br> 
-&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ 0.10 to 0.11<br> 
+<p>
+&nbsp;├─ Upgrade Guides<br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ 0.7 to 0.9<br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Upgrading-from-0.7-to-0.9">EN</a><br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-%E4%BB%8E-0.7-%E5%8D%87%E7%BA%A7%E5%88%B0-0.9">CN</a><br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ 0.9 to 0.10<br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Upgrading-from-0.9-to-0.10">EN</a><br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-从-0.9-升级到-0.10">CN</a><br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ 0.10 to 0.11<br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Upgrading-from-0.10-to-0.11">EN</a><br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-从-0.10-升级到-0.11">CN</a><br>
 &nbsp;&nbsp;└─
 </p>
