@@ -1,4 +1,4 @@
-<h3>
+<b>
 <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki">Home</a><br>
 &nbsp;&nbsp;│<br>
 &nbsp;&nbsp;├─ Upgrade Guides<br>
@@ -28,4 +28,4 @@
 &nbsp;&nbsp;└─ Modpack Information<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ Mod Addons&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Suggested-additional-mods">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-推荐附加模组">[CN]</a><br>
-</h3>
+</b>
