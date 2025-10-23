@@ -3,7 +3,7 @@
 <h3 align="center">警告与已知问题</h3>
 
 - 一如既往——我们建议您下载一个全新的 TFG 游戏实例，并将您的存档文件（连同您的 xaeros 文件夹、options.txt 等配置文件）复制过去，而不要直接在原实例内升级。同时，请经常备份！
-- 警告！如果您正将存档从 0.10 升级至 0.11，请阅读 [此处](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-Upgrading-from-0.10-to-0.11) 的升级指南。
+- 警告！如果您正将存档从 0.10 升级至 0.11，请阅读 [此处](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-从-0.10-升级到-0.11) 的升级指南。
 
 <h2 align="center">主要更新</h2>
 
