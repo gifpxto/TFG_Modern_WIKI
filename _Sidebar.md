@@ -1,6 +1,7 @@
-[Home](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki)
-<h3>
-&nbsp;├─ Upgrade Guides<br>
+<h2>
+<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki">Home</a><br>
+&nbsp;&nbsp;│<br>
+&nbsp;&nbsp;├─ Upgrade Guides<br>
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ 0.7 to 0.9<br>
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Upgrading-from-0.7-to-0.9">EN</a><br>
