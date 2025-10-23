@@ -9,11 +9,13 @@
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ 0.10 to 0.11&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Upgrading-from-0.10-to-0.11">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-从-0.10-升级到-0.11">[CN]</a><br>
 &nbsp;&nbsp;│<br>
+&nbsp;&nbsp;│<br>
 &nbsp;&nbsp;├─ Major Changelogs<br>
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ Update 0.10&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-0.10-Major-Release-Changelog">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-0.10-主版本更新日志">[CN]</a><br>
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ Update 0.11&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-0.11-Major-Release-Changelog">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-0.11-主版本更新日志">[CN]</a><br>
+&nbsp;&nbsp;│<br>
 &nbsp;&nbsp;│<br>
 &nbsp;&nbsp;├─ Developer Information<br>
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
@@ -24,6 +26,7 @@
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ Kubejs Scripts&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-TFG-Custom-Kubejs-Scripts">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-TFG自定义Kubejs脚本">[CN]</a><br>
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ Worldgen&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Worldgen-notes">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-世界生成说明">[CN]</a><br>
+&nbsp;&nbsp;│<br>
 &nbsp;&nbsp;│<br>
 &nbsp;&nbsp;└─ Modpack Information<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
