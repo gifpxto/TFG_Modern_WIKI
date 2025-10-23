@@ -15,5 +15,9 @@
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ Update 0.11&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-0.11-Major-Release-Changelog">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-0.11-主版本更新日志">[CN]</a><br>
 &nbsp;&nbsp;│<br>
-&nbsp;&nbsp;└─
+&nbsp;&nbsp;└─ Developer Information<br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ Dev Cheat Sheet&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Dev-Cheat-Sheet">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-开发速查表">[CN]</a><br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ Worldgen Information&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Worldgen-notes">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-世界生成说明">[CN]</a><br>
 </h3>
