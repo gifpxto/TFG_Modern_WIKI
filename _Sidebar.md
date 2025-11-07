@@ -25,7 +25,9 @@
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ Kubejs Scripts&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-TFG-Custom-Kubejs-Scripts">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-TFG自定义Kubejs脚本">[CN]</a><br>
 &nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
-&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ Worldgen&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Worldgen-notes">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-世界生成说明">[CN]</a><br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ Worldgen&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Worldgen-notes">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-世界生成说明">[CN]</a><br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>
+&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ Chinese Localization Workflow &nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Chinese-Localization-Workflow">[EN]</a><br>
 &nbsp;&nbsp;│<br>
 &nbsp;&nbsp;│<br>
 &nbsp;&nbsp;└─ <ins>Modpack Information</ins><br>
