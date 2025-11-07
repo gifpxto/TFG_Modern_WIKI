@@ -8,6 +8,7 @@ The repository primarily uses 2 branches: `dev` and `translate/zh_cn`
 - `dev` is a protected branch. It does not accept PRs from other repositories directly, only Merge Requests from the `translate/zh_cn` branch within *this* repository. I review all MRs (including in-game checks).
 - After translation and proofreading are complete, the content is finally submitted via a PR to the upstream repository's `dev` branch.
 - We use [pull](https://github.com/wei/pull) to sync content from the upstream repository. This step does not require review.
+- Do not translate `tfg/en_us/ore_veins.json` directly. It is generated from `https://github.com/TerraFirmaGreg-Team/Tools-Modern/tree/dev/OresToFieldGuide/data`, translate it here.
 
 ## Paratranz
 
