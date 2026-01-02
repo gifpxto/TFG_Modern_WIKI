@@ -1,10 +1,13 @@
 # Startup Scripts
+
 ## General Info
+
 * Other kubejs binders still work with any of these methods e.g. `.tagBlock()`
 * Unless otherwise stated--All new methods can accept cardinal based block state jsons to allow them to rotate around the y-axis. Example below.
 
-Example of a cardinal block state json. 
-```json
+Example of a cardinal block state json.
+
+<pre>
 {
   "variants": {
     "facing=east": {
@@ -24,92 +27,232 @@ Example of a cardinal block state json.
     }
   }
 }
-```
+</pre>
 
-***
-***
 ***
 
 ## Particle Emitter Blocks
-There are two methods available for creating particle emitting blocks; `tfg:particle_emitter_decoration` and `tfg:particle_emitter`. Creating a particle_emitter_decoration with make a block with properties similar to a grass block--With random offset, smaller box size, canSurvive conditions, etc. Creating a particle_emitter will create a normal minecraft block.
 
-### Method
+> :bulb: **Particle Builders:** TFG has a few builders that allow for custom particle emitter blocks `tfg:particle_emitter_decoration`,`tfg:particle_emitter` and `tfg:active_particle_emitter`. Particle emitter blocks use `consumer<particles>` which means that multiple particle sets can be assigned per block.
+
+### Method Types
+
+**Type:** `tfg:particle_emitter` & `tfg:particle_emitter_decoration`
+
+**Extra Methods:**
+
 ```js
-	event.create(string name, 'tfg:particle_emitter_decoration') // or 'tfg:particle_emitter'
-		.particleOffset(double x, double y, double z)        // Determines the offset range that the particles spawn at. (default: 0.25, 1.0, 0.25)
-		.particleVelocity(double x, double y, double z)      // Determines the velocity of the particles. (default: 0.0, 0.07, 0.0)
-		.particle(string simpleParticleType)                 // Determines the type of particle
-		.dustColor(float r, float g, float b, float scale)   // Optional. If particle type is 'minecraft:dust', assigns color and scale. (float from 0.0 to 1.0)
-		.particleCount(int)                                  // Determines the number of particles spawning per tick. (Default: 1)
-		.particleForced(boolean)                             // Determines if the particles will be visible from a far distance. (Default: false)
+.particles(particles: Consumer<ParticleSetBuilder>)
 ```
-### Example
+
+> Sets the properties of the spawned particle.
+
+```js
+.hasTicker(ticker: Boolean)
+```
+
+> Sets if the block should become a block entity and use a dedicated ticker. Required for custom particle delays. and to continue spawning particles outside the players immediate range. Defaults to `false`.
+
+```js
+.emitDelay(delay: Int);
+```
+
+> Requires `ticker(true)`. Defines the upper range of the custom ticker delay scaling. Particles will spawn at random tick intervals using `Math.max(0, delay)`. Defaults to `0`.
+
+***
+
+**Extra Consumers:** `Consumer<ParticleSetBuilder>`
+
+`ParticleSetBuilder` **Methods:**
+
+```js
+.position(position: {Double x, Double y, Double z})
+```
+
+> Sets the initial starting position of the particle emitter relative to the beginning vertex of the block position. Defaults `(0.5, 0.5, 0.5)`.
+
+```js
+.range(range: {Double x, Double y, Double z})
+```
+
+> Sets the spawning radius for all axis with `postion` as the center. Defaults `(0.25, 1.0, 0.25)`.
+
+```js
+.velocity(velocity: {Double x, Double y, Double z})
+```
+
+> Sets the initial linear velocity of the particle. Defaults `(0, 0, 0)`.
+
+```js
+.particle(particle: {Supplier<SimpleParticleType> | "minecraft:dust"})
+```
+
+> Sets the `SimpleParticleType` to be spawned. If `minecraft:dust` is used--enables `dust` method.
+
+```js
+.count(count: Int)
+```
+
+> Particle quantity to be spawned during each emmision tick. Default to `1`.
+
+```js
+.forced(forced: Boolean)
+```
+
+> Sets wether particle displays should be "forced". Which allows the client renderer to ignore user particle config settings. Only works for some particle types like `minecraft:campfire_signal_smoke`. Defaults to `false`
+
+```js
+.dust(dust: {Float r, Float g, Float b, Float scale})
+```
+
+> if `particle` = `minecraft:dust` then an extra method is available to set the RGB color and scale of the dust particles. Defaults `(1.0, 1.0, 1.0, 1.0)`.
+
+**Example:**
+
 ```js
 StartupEvents.registry('block', event => {
-	event.create('tfg:test', 'tfg:particle_emitter_decoration')		
-		.particleOffset(0.3, 2, 0.3)                        //x, y, z
-		.particleVelocity(0, 0.1, 0)                        //x, y, z
-		.particle('minecraft:dust')
-		.dustColor(0.0, 1.0, 0.2, 1.5)                      //r, g, b, scale
-		.particleCount(6)
-		.particleForced(true)
-})
+
+ event.create('tfg:example_a', 'tfg:particle_emitter_decoration')
+    .particles(a => a
+        .position(0.5, 0.5, 0.5)
+        .range(0.3, 2, 0.3)
+        .velocity(0, 0.1, 0)
+        .count(6)
+        .forced(true)
+        .particle('minecraft:dust')
+        .dust(0.0, 1.0, 0.2, 1.5))
+    .hasTicker(true)
+    .emitDelay(5);
+
+});
 
 ```
-The above example will make a decoration block that spawns green `minecraft:dust` particles above the block. v
+
+The above example will make a decoration block that spawns 6 green `minecraft:dust` particles in the center of the block with a y-radius of 2 blocks. And an average delay between 0-5 ticks. This block renders as a block entity so particles will spawn even at a distance, and as a decoration builder it behaves similarly to something like a flower block:
+
 ![particle_emitter_decoration_example](https://github.com/user-attachments/assets/82e6671e-acc6-4373-abfd-e4a4a03e1bc2)
-Notes: 
-* Forcing particles will enable them to appear at far distances, but they will not generate if the player is not within range.
-* All binders are optional, the builder method has pre set defaults.
-* Particles in Minecraft behave with their own custom hard-coded physics on a per-particle basis. A particle may not generate as you might expect.
+
+**Type:** `tfg:active_particle_emitter`
+
+**Extra Methods:**
+
+> 📝 **Note:** active particle emitter consumers use the same methods as the above particle emitter consumers.
+
+```js
+.activeParticles(particles: Consumer<ParticleSetBuilder>)
+```
+
+> Sets the properties of the spawned particles while the block has the `ACTIVE=TRUE` blockstate.
+
+```js
+.inactiveParticles(particles: Consumer<ParticleSetBuilder>)
+```
+
+> Sets the properties of the spawned particles while the block has the `ACTIVE=FALSE` blockstate.
+
+```js
+.activeLight(active_light: Int)
+```
+
+> Sets the emitted light-level while the block has the `ACTIVE=TRUE` blockstate. Clamped `(0-15)`. Optional.
+
+```js
+.inactiveLight(active_light: Int)
+```
+
+> Sets the emitted light-level while the block has the `ACTIVE=FALSE` blockstate. Clamped `(0-15)`. Optional.
+
+**Example:**
+
+```js
+StartupEvents.registry('block', event => {
+
+    event.create('tfg:example_b', 'tfg:active_particle_emitter')
+        .activeLight(12)
+        .inactiveLight(0)
+        // First particle set
+        .activeParticles(a => a
+            .particle('tfg:fish_school')
+            .position(0.5, 1.5, 0.5)
+            .range(0.0, 2.0, 0.0)
+            .velocity(0.0, 0.0, 0.0)
+            .count(5)
+            .forced(false)
+        )
+        // Second particle set
+        .activeParticles(a => a
+            .particle('minecraft:current_down')
+            .position(0.0, 3.8, 0.0)
+            .range(5.0, 0.0, 5.0)
+            .velocity(0.0, 0.1, 0.0)
+            .count(5)
+            .forced(false)
+        )
+        // Third particle set
+        .activeParticles(a => a
+            .particle('minecraft:current_down')
+            .position(0.0, 3.8, 0.0)
+            .range(0.5, 0.0, 0.5)
+            .velocity(0.0, 0.1, 0.0)
+            .count(5)
+            .forced(false)
+        )
+        .hasTicker(true)
+        .emitDelay(20);
+
+});
+```
 
 ***
-***
-***
-
 
 ## Decorative Plant Blocks
+
 We have several types of decorative plants.
 
 The basic `tfg:decorative_plant` will create a block with typical plant block attributes like random offset, instant break, non placeable on unsupported faces, and smaller box size. By default the builder will automatically make loot tables for harvesting the plant with knives, hoes, and scythes. If you want to replace this item with something else, use the `lootItem()` method, which will mean you can only use shears to pick up the 'original' block. It also supports waterlogging with water, sea water, spring water, and mars water. (More fluids can be added via Core)
 
-The `tfg:tall_decorative_plant` does the same thing but as an n-block tall plant. Use the `height()` method to set the maximum height of the tall block, up to a maximum of 5. 
+The `tfg:tall_decorative_plant` does the same thing but as an n-block tall plant. Use the `height()` method to set the maximum height of the tall block, up to a maximum of 5.
 
 `tfg:floating_decorative_plant` inherits from the basic one and is made for plants that float on water, like lily pads. It has a boolean `xz_offset()` method (`true` by default) that controls whether or not this block should have a random XZ offset, for things like algae.
 
 `tfg:attached_decorative_plant` inherits from the basic one and is used for plants that are attached to other blocks, like tfc's artists conk. It will only attach to blocks that have the `tfg:decorative_plant_attachable` tag. It also has a `allowVertical()` boolean method (`false` by default) to allow placements on the top and bottom sides of blocks.
 
 ### Methods
+
 ```js
 event.create(string name, 'tfg:decorative_plant')      // Default box size (3, 0, 3, 13, 7, 13)
 ```
+
 ```js
 event.create(string name, 'tfg:tall_decorative_plant') // Default box size (2, 0, 2, 14, 16, 14)
 ```
 
 ### Examples
+
 ```js
 StartupEvents.registry('block', event => {
-	event.create('tfg:test', 'tfg:decorative_plant')
-		.soundType('nether_wart')        
-		.tagItem('tfg:venus_plants')
-		.box(3, 0, 3, 13, 14, 13)
+ event.create('tfg:test', 'tfg:decorative_plant')
+  .soundType('nether_wart')        
+  .tagItem('tfg:venus_plants')
+  .box(3, 0, 3, 13, 14, 13)
 })
 ```
+
 ```js
 StartupEvents.registry('block', event => {
-	event.create('tfg:test', 'tfg:tall_decorative_plant')
-		.soundType('nether_wart')
-		.tagItem('tfg:venus_plants')
-		.lightLevel(0.4)
-		.renderType('translucent')
-		.height(3) // 2 by default
+ event.create('tfg:test', 'tfg:tall_decorative_plant')
+  .soundType('nether_wart')
+  .tagItem('tfg:venus_plants')
+  .lightLevel(0.4)
+  .renderType('translucent')
+  .height(3) // 2 by default
 })
 ```
 
 You will also need to provide a blockstate file for the tall_decorative_plant, like this:
 
 It needs states for ALL of the possible heights from 0 to 4, even if some are unused! Otherwise you get log spam.
+
 ```json
 {
   "variants": {
@@ -131,25 +274,30 @@ It needs states for ALL of the possible heights from 0 to 4, even if some are un
   }
 }
 ```
-An example of `tfg:decorative_plant`. 
+
+An example of `tfg:decorative_plant`.
 ![decorative_plant_example](https://github.com/user-attachments/assets/dea8d5e2-e1f0-4c85-8600-17d6528b655d)
-An example of `tfg:tall_decorative_plant`. 
+An example of `tfg:tall_decorative_plant`.
 ![double_decorative_plant_example](https://github.com/user-attachments/assets/56c6b828-e726-43c8-86eb-600af1830e22)
 Notes:
+
 * Tall decorative blocks do not currently support cardinal block states.
 
 ## Tall Decorative Plant Configured Features
+
 To help with placing the tall decorative plants, there's a `tfg:tall_decorative_plant` configured feature. You can use it like this:
+
 ```java
-	"type": "tfg:tall_decorative_plant",
-	"config": {
-		"block": "betterend:lanceleaf",
-		"plantHeight": 5,
-		"minHeight": 4,
-		"maxHeight": 7,
-		"middle": 2
-	}
+ "type": "tfg:tall_decorative_plant",
+ "config": {
+  "block": "betterend:lanceleaf",
+  "plantHeight": 5,
+  "minHeight": 4,
+  "maxHeight": 7,
+  "middle": 2
+ }
 ```
+
 * `block` specifies the block ID to use. This must be a `tfg:tall_decorative_plant` block.
 * `plantHeight` is the "normal" height of the plant to use and should be the same as the `height()` method in the block builder.
 * `minHeight` is the minimum height of the plant that you want to be placed. The smallest this can be is `plantHeight - 1`.
