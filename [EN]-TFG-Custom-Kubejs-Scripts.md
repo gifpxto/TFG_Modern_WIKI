@@ -7,7 +7,7 @@
 
 Example of a cardinal block state json.
 
-<pre>
+```json
 {
   "variants": {
     "facing=east": {
@@ -27,11 +27,137 @@ Example of a cardinal block state json.
     }
   }
 }
-</pre>
+```
 
 ***
 
-## Particle Emitter Blocks
+## Custom GT Conditions
+
+> :bulb: **Custom Recipe Conditions:** TFG has multiple custom recipe conditions with schema bindings for TFC and Ad Astra environments.
+
+### Condition Methods
+
+**Type:** `Oxygenated Condition`
+
+```js
+.isOxygenated(event, oxygenated: Boolean)
+```
+
+> Sets whether the recipe requires an oxygenated environment provided by Ad Astra's oxygen API. If `true` the recipe requires oxygen. If `false` the recipe doesn't allow oxygen to be present.
+
+***
+
+**Type:** `Month Condition`
+
+```js
+.months(event, months: String[])
+```
+
+> Sets whether the recipe can only be ran during the provided month whitelist. Example: `march, april, december`
+
+```js
+.monthsRange(event, months: String start, String end)
+```
+
+> Sets the month range in which recipes can be ran. Can wrap. Example: `december, june`
+
+***
+
+**Type:** `Season Condition`
+
+```js
+.seasons(event, seasons: String[])
+```
+
+> Sets whether the recipe can only be ran during the provided seasons whitelist. Example: `spring, fall`
+
+```js
+.seasonsRange(event, seasons: String start, String end)
+```
+
+> Sets the season range in which recipes can be ran. Can wrap. Example: `summer, winter`
+
+***
+
+**Type:** `Temperature Condition`
+
+```js
+.climateAvgTemperatureRange(event, temperate: Float start, Float end)
+```
+
+> Sets the average climate temperature range in which recipes can be ran. Min: `-1000C`, Max: `1000C`
+
+```js
+.climateAvgTemperatureGreaterThan(event, temperate: Float value)
+```
+
+> Sets the minimum average climate temperature in which recipes will run.
+
+```js
+.climateAvgTemperatureLessThan(event, temperate: Float value)
+```
+
+> Sets the maximum average climate temperature in which recipes will run.
+
+***
+
+**Type:** `Rainfall Condition`
+
+```js
+.climateAvgRainfallRange(event, rainfall: Float start, Float end)
+```
+
+> Sets the average climate rainfall range in which recipes can be ran. Min: `0mm`, Max: `500mm`
+
+```js
+.climateAvgRainfallGreaterThan(event, rainfall: Float value)
+```
+
+> Sets the minimum average climate rainfall in which recipes will run.
+
+```js
+.climateAvgRainfallLessThan(event, rainfall: Float value)
+```
+
+> Sets the maximum average climate rainfall in which recipes will run.
+
+***
+
+**Type:** `Gravity Condition`
+
+```js
+.gravityRange(event, gravity: Float start, Float end)
+```
+
+> Sets the local gravity range in which recipes can be ran. In m/s^2.
+
+```js
+.gravityGreaterThan(event, rainfall: Float value)
+```
+
+> Sets the minimum local gravity in which recipes will run.
+
+```js
+.gravityLessThan(event, rainfall: Float value)
+```
+
+> Sets the maximum local gravity in which recipes will run.
+
+***
+
+### Custom Condition Example
+
+```js
+let a = event.recipes.gtceu.greenhouse('tfg:example')
+    .notConsumable(input)
+    .itemOutputs(output)
+    .duration(20)
+    .EUt(20)
+
+TFGRecipeSchemaBindings.isOxygenated(a, true)
+```
+
+## Custom Builders
 
 > :bulb: **Particle Builders:** TFG has a few builders that allow for custom particle emitter blocks `tfg:particle_emitter_decoration`,`tfg:particle_emitter` and `tfg:active_particle_emitter`. Particle emitter blocks use `consumer<particles>` which means that multiple particle sets can be assigned per block.
 
