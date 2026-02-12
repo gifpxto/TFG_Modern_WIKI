@@ -1,0 +1,64 @@
+#### Setup
+Create `gradle-local.properties`, with the contents `instancePath = C:/Path//To//Instance`.
+
+Create a symlink `src/dev/java/resources/assets/tfg` --->> `ModpackInstance/kubejs/assets/tfg`.
+
+### Default datagen
+By default, registrate will look for a texture named the same as the block ID, and use that as a texture for all sides of the block. For items, registrate will look for a simple texture and use that for the item. 
+
+To disable datagen for a block/item:
+
+`.setData(ProviderType.BLOCKSTATE, NonNullBiConsumer.noop())`
+`.setData(ProviderType.ITEM_MODEL, NonNullBiConsumer.noop())`
+
+### Machines
+
+ Machine builders have a bunch of methods e.g. `workableTieredHullModel`, `colorOverlayTieredHullModel` which you call to setup a model provider for a machine.
+
+### Items
+
+Call `.model` on an item definition.
+
+Example with multiple model layers: 
+```
+.model((ctx, prov) -> prov.generated(ctx::getEntry,
+  TFGCore.id("item/wireless_card/wireless_card_base"),
+  TFGCore.id("item/wireless_card/wireless_card_layer1"),
+  TFGCore.id("item/wireless_card/wireless_card_layer2")))
+```
+
+### Blocks
+
+Datagen is done by using the `.blockState` method in a registrate block definition. The blockState method takes a function with two args, the datagen context and the model provider. The `ModelUtils` file has util methods for creating the most common block models.
+
+For example: 
+
+`ModelUtils.createActiveModel(TFGCore.id("block/casings/machine_casing_vacuum_engine_intake"))` Creates an active/inactive block model using the given texture, assuming the active texture has the suffix _active
+
+`ModelUtils.existingActiveModel(TFGCore.id("block/casings/bioculture_rotor_secondary"))` Looks for an existing active/inactive block model and creates a blockstate based on that.
+
+`GTModels.cubeAllModel(TFGCore.id("block/casings/electromagnetic_accelerator"))` Creates a simple block model with the specified texture.
+
+#### Using existing models and defining textures to be used
+
+```
+(datagenContext, modelProvider) -> modelProvider.models().withExistingParent(datagenContext.getName(), GTCEu.id("block/cube_2_layer/all"))
+                .texture("bot_all", textureResourceLocation)
+                .texture("top_all", texture2ResourceLocation)
+```
+
+### Defining custom block states
+
+```
+(ctx, prov) -> {
+  /// Creates a new model for the inactive block state
+  var inactive = prov.models().cubeAll(ctx.getName(), inactiveTexture)
+  /// Looks for an existing model for the active block state
+  var active = prov.models().getExistingFile(activeModelPath);
+
+  prov.getVariantBuilder(ctx.getEntry()).partialState().with(GTBlockStateProperties.ACTIVE, false)
+                .modelForState().modelFile(inactive).addModel()
+                .partialState().with(GTBlockStateProperties.ACTIVE, true)
+                .modelForState().modelFile(active).addModel();
+}
+```
