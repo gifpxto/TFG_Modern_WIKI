@@ -72,6 +72,7 @@ For example:
 ### Defining items within block definitions
 
 `.simpleItem()` Creates a block item that uses the block model for rendering.
+
 `.item()` Returns a block item builder
 
 ### Defining loot tables and block drops
