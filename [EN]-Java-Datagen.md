@@ -1,33 +1,39 @@
 #### Setup
-Create `gradle-local.properties`, with the contents `instancePath = C:/Path//To//Instance`.
-
 Create a symlink `src/dev/java/resources/assets/tfg` --->> `ModpackInstance/kubejs/assets/tfg`.
 
-### Default datagen
+## Default datagen
+
 By default, registrate will look for a texture named the same as the block ID, and use that as a texture for all sides of the block. For items, registrate will look for a simple texture and use that for the item. 
 
-To disable datagen for a block/item:
+To disable datagen for a block:
+
+`.setData(ProviderType.LOOT, NonNullBiConsumer.noop())`
 
 `.setData(ProviderType.BLOCKSTATE, NonNullBiConsumer.noop())`
+
+To disable datagen for an item:
+
 `.setData(ProviderType.ITEM_MODEL, NonNullBiConsumer.noop())`
 
-### Machines
+## Machines
 
- Machine builders have a bunch of methods e.g. `workableTieredHullModel`, `colorOverlayTieredHullModel` which you call to setup a model provider for a machine.
+Machine builders have a bunch of methods e.g. `workableTieredHullModel`, `colorOverlayTieredHullModel` which you call to setup a model provider for a machine.
 
-### Items
+## Items
 
 Call `.model` on an item definition.
 
 Example with multiple model layers: 
 ```
-.model((ctx, prov) -> prov.generated(ctx::getEntry,
+.model(ModelUtils.layeredItemModel(
   TFGCore.id("item/wireless_card/wireless_card_base"),
   TFGCore.id("item/wireless_card/wireless_card_layer1"),
   TFGCore.id("item/wireless_card/wireless_card_layer2")))
 ```
 
-### Blocks
+## Blocks
+
+### Blockstate and Models
 
 Datagen is done by using the `.blockState` method in a registrate block definition. The blockState method takes a function with two args, the datagen context and the model provider. The `ModelUtils` file has util methods for creating the most common block models.
 
@@ -47,7 +53,7 @@ For example:
                 .texture("top_all", texture2ResourceLocation)
 ```
 
-### Defining custom block states
+#### Defining custom block states
 
 ```
 (ctx, prov) -> {
@@ -62,3 +68,18 @@ For example:
                 .modelForState().modelFile(active).addModel();
 }
 ```
+
+### Defining items within block definitions
+
+`.simpleItem()` Creates a block item that uses the block model for rendering.
+`.item()` Returns a block item builder
+
+### Defining loot tables and block drops
+
+By default, blocks will drop themselves. Use the `.loot()` method to define custom drops
+
+Examples: 
+
+`.loot((ctx, b) -> ctx.dropOther(b, MARS_DIRT))` Drop a different item
+
+`.loot((ctx, b) -> ctx.createShearsOnlyDrop(b, ITEM))` 
