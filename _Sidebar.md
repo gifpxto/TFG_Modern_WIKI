@@ -25,6 +25,8 @@
 &nbsp;│&nbsp;&nbsp;&nbsp;│<br>
 &nbsp;│&nbsp;&nbsp;&nbsp;├─ Kubejs Scripts&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-TFG-Custom-Kubejs-Scripts">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-TFG自定义Kubejs脚本">[CN]</a><br>
 &nbsp;│&nbsp;&nbsp;&nbsp;│<br>
+&nbsp;│&nbsp;&nbsp;&nbsp;├─ Datagen&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Java-Datagen">[EN]</a><br>
+&nbsp;│&nbsp;&nbsp;&nbsp;│<br>
 &nbsp;│&nbsp;&nbsp;&nbsp;├─ Worldgen&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Worldgen-notes">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-世界生成说明">[CN]</a><br>
 &nbsp;│&nbsp;&nbsp;&nbsp;│<br>
 &nbsp;│&nbsp;&nbsp;&nbsp;└─ Paratranz Loc. Workflow&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Chinese-Localization-Workflow">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/TFG%E6%B1%89%E5%8C%96%E5%B7%A5%E4%BD%9C%E6%B5%81">[CN]</a><br>
