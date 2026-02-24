@@ -1,6 +1,13 @@
 #### Setup
-Create two symlinks:
-1) `src/dev/java/resources/assets/tfg` -> `ModpackInstance/kubejs/assets/tfg`
+Create the file gradle-local.properties and enter the following: 
+```
+// If the TFG-Core jar file in your modpack mods folder should be automatically replaced with the latest one from core, whenever core is rebuilt
+enable_copy_to_instance = true 
+// Path to modpack folder
+instance_path = C:/path//to//modpack
+```
+
+Create a symlink:
 2) `src/dev/resources/assets/tfg` -> `ModpackInstance/kubejs/assets/tfg`
 
 ## Default datagen
