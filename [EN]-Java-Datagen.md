@@ -1,5 +1,7 @@
 #### Setup
-Create a symlink `src/dev/java/resources/assets/tfg` --->> `ModpackInstance/kubejs/assets/tfg`.
+Create two symlinks:
+1) `src/dev/java/resources/assets/tfg` -> `ModpackInstance/kubejs/assets/tfg`
+2) `src/dev/resources/assets/tfg` -> `ModpackInstance/kubejs/assets/tfg`
 
 ## Default datagen
 
