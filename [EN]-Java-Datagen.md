@@ -6,10 +6,6 @@ enable_copy_to_instance = true
 // Path to modpack folder
 instance_path = C:/path//to//modpack
 ```
-
-Create a symlink:
-2) `src/dev/resources/assets/tfg` -> `ModpackInstance/kubejs/assets/tfg`
-
 ## Default datagen
 
 By default, registrate will look for a texture named the same as the block ID, and use that as a texture for all sides of the block. For items, registrate will look for a simple texture and use that for the item. 
