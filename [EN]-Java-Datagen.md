@@ -1,5 +1,8 @@
 #### Setup
-Create the file gradle-local.properties and enter the following: 
+Create the file `gradle-local.properties` and enter the following:
+
+> ⚠️Important: When setting the instance_path use forward slashes, not back slashes.
+
 ```
 // If the TFG-Core jar file in your modpack mods folder should be automatically replaced with the latest one from core, whenever core is rebuilt
 enable_copy_to_instance = true 
