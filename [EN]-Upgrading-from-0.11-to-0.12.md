@@ -27,6 +27,9 @@ Just create a new world as usual. Your world will remember that it was created i
 
 Create your world in 0.11.28, then update.
 
+## Custom Spawn Locations
+
+When creating your world, you are now able to select where your worldspawn will be. On a multiplayer server, all players will spawn at this spawn point like they would normally.
 
 ***
 Note that TFC is still changing its 1.21 worldgen, and we will be backporting future changes.
