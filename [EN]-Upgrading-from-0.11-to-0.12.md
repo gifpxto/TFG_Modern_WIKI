@@ -1,0 +1,14 @@
+**Please remember to create a new instance of TFG and copy your world across into it, instead of upgrading it in-place!** This is both safer, and also lets you preview your upgraded world, so you can go back and prepare it better.
+
+If you're upgrading from 0.10, please follow the [0.11 upgrade instructions first](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Upgrading-from-0.10-to-0.11).
+
+Worlds from 0.11 are safe to update to 0.12, but there are some important things to know:
+
+### New Worldgen
+0.12 has **new overworld world generation**. You do not have to make a new world to update.
+- If you have an **old** world and you want to continue using **old** worldgen: you don't have to do anything. Your world will continue to generate new chunks with the old worldgen, though it will have some of the new things like new crops and fluid vein features.
+- If you have an **old** world and you want to use the **new** worldgen: Open the `defaultconfigs/tfg-server.toml` file, and at the very bottom, replace `worldgenOverrides = []` with `worldgenOverrides = ["minecraft:overworld"]`. **You will need to make sure your config has this line every time you update in the future.** Note that this _will_ cause ugly chunk boundaries. The shape of continents is roughly the same, so if this is something you care about, generate your whole continent before upgrading, so then the chunk borders will be in the ocean.
+- If you want to make a **new** world with **new** worldgen: Just create a new world as usual. Your world will remember that it was created in the new worldgen and you don't have to touch any configs.
+- If you want to make a **new** world with **old** worldgen: Create your world in 0.11.28, then update.
+
+Note that TFC is still changing its 1.21 worldgen, and we will be backporting future changes.
