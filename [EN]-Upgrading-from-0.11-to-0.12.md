@@ -13,7 +13,7 @@ You don't have to do anything. Your world will continue to generate new chunks w
 
 ## If you have an **old** world and you want to use the **new** worldgen
 
-Open the `defaultconfigs/tfg-server.toml` file, and at the very bottom, replace `worldgenOverrides = []` with `worldgenOverrides = ["minecraft:overworld"]`. **You will need to make sure your config has this line every time you update in the future.**
+Open the `defaultconfigs/tfg-server.toml` file, and at the very bottom, replace `worldgenOverrides = []` with `worldgenOverrides = ["minecraft:overworld=1"]`. **You will need to make sure your config has this line every time you update in the future.**
 
 Note that this _will_ cause ugly chunk boundaries. The shape of continents is roughly the same, so if this is something you care about, generate your whole continent before upgrading, so then the chunk borders will be in the ocean. 
 
