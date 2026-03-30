@@ -25,7 +25,7 @@ Just create a new world as usual. Your world will remember that it was created i
 
 ## If you want to make a **new** world with **old** worldgen
 
-Create your world in 0.11.28, then update. Or start in 0.12 and set `worldgenOverrides = ["minecraft:overworld=0"]`
+Create your world in 0.11.28, then update. Or start in 0.12 but set `worldgenOverrides = ["minecraft:overworld=0"]` before generating a world.
 
 ## Custom Spawn Locations
 
