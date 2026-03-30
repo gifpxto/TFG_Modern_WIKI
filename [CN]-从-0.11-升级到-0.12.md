@@ -13,7 +13,7 @@
 
 ## 如果你使用**旧世界**，但希望使用**新地形**生成
 
-打开 `defaultconfigs/tfg-server.toml` 文件，在文件最底部，将 `worldgenOverrides = []` 替换为 `worldgenOverrides = ["minecraft:overworld"]`。**今后每次升级时，都要确保配置文件中保留这一行。**
+打开 `defaultconfigs/tfg-server.toml` 文件，在文件最底部，将 `worldgenOverrides = []` 替换为 `worldgenOverrides = ["minecraft:overworld=1"]`。**今后每次升级时，都要确保配置文件中保留这一行。**
 
 注意：这样修改*会*出现明显生硬的区块边界。大陆的整体轮廓大致保持一致，因此如果你在意这一点，请在升级前先生成完整的大陆，让区块边界落在海洋区域。
 
