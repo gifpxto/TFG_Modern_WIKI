@@ -4,6 +4,11 @@ If you're upgrading from 0.10, please follow the [0.11 upgrade instructions firs
 
 Worlds from 0.11 are safe to update to 0.12, but there are some important things to know:
 
+# New Fluid Veins
+We have completely redone the overworld fluid veins so some of them depend on climate and biome. As a consequence, the fluid veins you used to have around your base will likely be different than before. Check out the new EMI tab to find out where to find new good veins you can move your fluid rigs to.
+
+If your chunks have no fluid at all, try closing your game, deleting your `.minecraft/saves/(world name)/data/gtceu_bedrock_fluid.dat` file, and then launching your game again. This clears gregtech's cache of fluid veins, forcing it to generate new ones.
+
 # New Worldgen
 0.12 has **new overworld world generation**. You do not have to make a new world to update.
 
