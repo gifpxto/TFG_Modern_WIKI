@@ -21,6 +21,8 @@ We've backported TFC's new 1.21 world generation. By default, 0.11 worlds will c
 
 We've also backported some of the new crops, animals, and decorative plants, as well as added a new system to set your spawn in different climates for an easier or harder experience!
 
+Please keep in mind that TFC is still updating its worldgen and we will be backporting any further changes. So the current worldgen is **not final**.
+
 ## Fluid veins
 Fluid veins have changed to be more climate and biome dependent. Now, you may need to travel a bit in order to find good fluid veins, encouraging exploration and train networks. Areas with good amounts of fluid will have new features on the surface, such as a small oil tar pool, or natural gas vents. Check out the new EMI tab for where to find good veins. (Note that even the "bad" veins should still be good enough for players who aren't using oil as a main fuel source!)
 In addition, there's a new "ULV fluid rig" for natural gas, if you'd like to go that route.
