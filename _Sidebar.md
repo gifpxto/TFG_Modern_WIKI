@@ -18,7 +18,7 @@
 &nbsp;│&nbsp;&nbsp;&nbsp;│<br>
 &nbsp;│&nbsp;&nbsp;&nbsp;├─ Update 0.11&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-0.11-Major-Release-Changelog">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-0.11-主版本更新日志">[CN]</a><br>
 &nbsp;│&nbsp;&nbsp;&nbsp;│<br>
-&nbsp;│&nbsp;&nbsp;&nbsp;└─ Update 0.12&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-0.12-Major-Release-Changelog">[EN]</a><br>
+&nbsp;│&nbsp;&nbsp;&nbsp;└─ Update 0.12&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-0.12-Major-Release-Changelog">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-0.12-主版本更新日志">[CN]</a><br>
 &nbsp;│<br>
 &nbsp;│<br>
 &nbsp;├─ <ins>Developer Information</ins><br>
