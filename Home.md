@@ -9,7 +9,6 @@
 
 ***
 
-
 [EN]
 Welcome to the Wiki TFG:1.20.х.
 
@@ -28,3 +27,14 @@ If you want us to add any more information to our wiki, write to our [Discord](h
 内容分类按语言划分。
 
 如果您希望我们为 Wiki 添加更多内容，请通过我们的 [Discord](https://discord.gg/y4khKF9zjT) 服务器与我们联系！
+
+***
+
+[PT_BR]
+Bem-vindo à Wiki TFG:1.20.x.
+
+Aqui você pode encontrar as informações de seu interesse sobre alguns mods em nosso modpack.
+
+As categorias são divididas por idioma.
+
+Se você quiser que adicionemos mais informações à nossa wiki, fale conosco pelo [Discord](https://discord.gg/y4khKF9zjT)!
